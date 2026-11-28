@@ -1,0 +1,299 @@
+[Script Info]
+Title: pn-SomeSubs - Black Clover Season 2
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 640
+PlayResY: 360
+YCbCr Matrix: TV.601
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: main,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: italicstop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashback italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Ep Title,Trebuchet MS,24,&H0065A7CE,&H000000FF,&H64070805,&H000D1728,-1,-1,0,0,100,100,0,0,1,1,0,8,30,30,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:10.23,flashback,,0,0,0,,{\fs20\an7\fe162\b1\fad(400,400)\bord2\blur5\4a&HFF&\fnSweetest Cat Ever}\N{\pos(20,-2)\c&HFFFF00&\4c&H8485E4&}\NSomeSub ekip arkadaşı arıyor!\N{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} ibrahimhilmiykr\N{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} Itsu\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub \N
+Dialogue: 9,0:00:04.23,0:00:07.47,flashback,FINRAL,0,0,0,,Artık berabersek, savaşabiliriz!
+Dialogue: 9,0:00:07.98,0:00:09.36,flashback,FINRAL,0,0,0,,Değil mi, Langris?
+Dialogue: 9,0:00:10.82,0:00:12.19,flashback,LANGRIS,0,0,0,,Hakikatende...
+Dialogue: 9,0:00:12.19,0:00:14.70,flashback,LANGRIS,0,0,0,,Kaba bi' abisin!
+Dialogue: 9,0:00:14.95,0:00:17.49,flashback italics,ZENON (INT),0,0,0,,Artık ne kadar hızlı \Nışınlandığını biliyorum
+Dialogue: 9,0:00:17.49,0:00:21.09,flashback italics,ZENON (INT),0,0,0,,ne zaman yaptığı ve \Nneyin peşinde olduğunu da.
+Dialogue: 9,0:00:21.48,0:00:24.21,flashback italics,ZENON (INT),0,0,0,,İşi bitirmeye geldiklerinde\Nonları öldüreceğim.
+Dialogue: 9,0:00:24.73,0:00:26.18,flashback italics,ZENON (INT),0,0,0,,Mana Alanıma girdiğiniz an...
+Dialogue: 9,0:00:26.18,0:00:28.21,flashback italics,FINRAL (INT),0,0,0,,Mana Alanına girebilmek için\Nyakınlaşacağız!
+Dialogue: 9,0:00:31.93,0:00:33.13,flashback italics,ZENON (INT),0,0,0,,...bitti.
+Dialogue: 9,0:00:35.07,0:00:36.17,flashback italics,ZENON (INT),0,0,0,,Ne?
+Dialogue: 9,0:00:37.30,0:00:40.31,flashback italics,FINRAL (INT),0,0,0,,Hızımızı arttırmak için Mana Metodunu kullandım!
+Dialogue: 9,0:00:40.31,0:00:43.03,flashback italics,FINRAL (INT),0,0,0,,Langris'in büyüsü mekan dokusunu\Nyırtıp geçiyor!
+Dialogue: 9,0:00:43.03,0:00:46.35,flashback italics,FINRAL (INT),0,0,0,,Ne kadar güçlü olursan ol, savunman...
+Dialogue: 9,0:00:46.80,0:00:48.48,flashback italics,FINRAL (INT),0,0,0,,hiçbir şey ifade etmeyecek.
+Dialogue: 9,0:01:01.50,0:01:04.46,italics,YUNO (INT),0,0,0,,Kaç saniye...
+Dialogue: 9,0:01:05.37,0:01:09.54,italics,YUNO (INT),0,0,0,,Yok. Kaç dakikadır baygınım?
+Dialogue: 9,0:01:09.96,0:01:11.34,italics,YUNO (INT),0,0,0,,Zenon nerde?
+Dialogue: 9,0:01:12.22,0:01:13.49,italics,YUNO (INT),0,0,0,,Langris...
+Dialogue: 9,0:01:20.89,0:01:21.77,italics,YUNO (INT),0,0,0,,Bu...
+Dialogue: 9,0:01:22.51,0:01:26.23,italics,YUNO (INT),0,0,0,,Langris'in abisi, Asta'nın ekibinden.
+Dialogue: 9,0:01:28.28,0:01:29.61,italics,YUNO (INT),0,0,0,,Langris!
+Dialogue: 9,0:01:30.66,0:01:34.37,main,ZENON,0,0,0,,Her şeyi yok eden Mekansal \NBüyü bile
+Dialogue: 9,0:01:35.21,0:01:39.24,main,ZENON,0,0,0,,bir Şeytanın kalbini yok edemedi.
+Dialogue: 9,0:01:39.59,0:01:42.61,italics,YUNO (INT),0,0,0,,İkiside canından olacak!
+Dialogue: 9,0:01:43.33,0:01:46.09,italics,YUNO (INT),0,0,0,,Burda aylaklık edemem!
+Dialogue: 9,0:01:46.46,0:01:48.70,italics,YUNO (INT),0,0,0,,Kalk lan ayağa!
+Dialogue: 9,0:01:50.11,0:01:52.00,italics,YUNO (INT),0,0,0,,Ne yapıyorsun ulan?!
+Dialogue: 9,0:01:52.00,0:01:53.40,italics,YUNO (INT),0,0,0,,Kıpırda!
+Dialogue: 9,0:01:53.40,0:01:55.26,italics,YUNO (INT),0,0,0,,Kıpırdasana Allahın belası!
+Dialogue: 9,0:01:55.52,0:01:58.34,italics,YUNO (INT),0,0,0,,Hala daha...
+Dialogue: 9,0:02:03.25,0:02:07.24,italics,YUNO (INT),0,0,0,,Hala daha ne yapacağım acaba?
+Dialogue: 9,0:02:08.57,0:02:11.16,italics,YUNO (INT),0,0,0,,Bu herife hiçbir şey işlemiyor.
+Dialogue: 9,0:02:12.51,0:02:15.13,main,INTERNAL YUNO,0,0,0,,Ayağa kalksan bile ne yapacaksın ki?
+Dialogue: 9,0:02:17.15,0:02:19.66,main,ZENON,0,0,0,,Kazandım.
+Dialogue: 9,0:02:20.41,0:02:24.16,italics,YUNO (INT),0,0,0,,Yanlış tercihler mi yaptım?
+Dialogue: 9,0:02:25.57,0:02:29.92,italics,YUNO (INT),0,0,0,,Daha önce kaybetmiştik, arkadaşlarımın\Nyarısı öldürülmüştü.
+Dialogue: 9,0:02:30.84,0:02:36.04,italics,YUNO (INT),0,0,0,,Kaptan'ın toplantısında büyük laflar ettim,\Nbu görev için beni seçtiler...
+Dialogue: 9,0:02:37.37,0:02:39.43,italics,YUNO (INT),0,0,0,,Çok sıkı çalıştım.
+Dialogue: 9,0:02:42.73,0:02:46.25,italics,YUNO (INT),0,0,0,,Hepsi burada bitecek mi?!
+Dialogue: 9,0:02:49.46,0:02:53.17,italics,YUNO (INT),0,0,0,,Ben bu kadar mıyım?
+Dialogue: 9,0:02:55.43,0:02:57.67,italics,YUNO (INT),0,0,0,,Çevremdeki herkes bana bir dahi dedi.
+Dialogue: 9,0:02:58.25,0:03:00.70,italics,YUNO (INT),0,0,0,,Köyümüzün umudu derlerdi.
+Dialogue: 9,0:03:01.21,0:03:03.78,italics,YUNO (INT),0,0,0,,Seçilmiştim... biliniyordum...
+Dialogue: 9,0:03:05.08,0:03:07.95,italics,YUNO (INT),0,0,0,,Kıskanıldım... Nefret edildim...
+Dialogue: 9,0:03:09.08,0:03:10.05,italics,YUNO (INT),0,0,0,,Güvenilmedim...
+Dialogue: 9,0:03:11.85,0:03:14.71,italics,YUNO (INT),0,0,0,,Kayıplar yaşadım ve bir söz verdim....
+Dialogue: 9,0:03:16.25,0:03:17.12,italics,YUNO (INT),0,0,0,,Ben...
+Dialogue: 9,0:03:18.05,0:03:21.81,italics,YUNO (INT),0,0,0,,Onunla bir anlaşma yaptım...
+Dialogue: 9,0:03:25.33,0:03:28.06,italics,YUNO (INT),0,0,0,,Burada ölmeyeceğim!
+Dialogue: 9,0:03:31.02,0:03:32.09,main,SOUL VOICE,0,0,0,,Haklısın.
+Dialogue: 9,0:03:35.13,0:03:36.53,main,SOUL VOICE,0,0,0,,Ben senim
+Dialogue: 9,0:03:37.60,0:03:41.23,main,SOUL VOICE,0,0,0,,ama senin kendi gücün de olmalı.
+Dialogue: 9,0:03:46.66,0:03:49.66,main,YUNO,0,0,0,,bir büyü kitabı mı?
+Dialogue: 9,0:03:55.67,0:03:57.89,main,ALBERT,0,0,0,,Biliyordum! Usta Yuno gerçekdende...
+Dialogue: 9,0:03:58.33,0:04:01.03,italics,PATRI (INT),0,0,0,,Tahmin ettiğim gibi. Rüzgar Büyüsü...
+Dialogue: 9,0:04:01.03,0:04:02.76,italics,PATRI (INT),0,0,0,,Lİcht ve Tetia'nın...
+Dialogue: 9,0:04:05.17,0:04:10.65,main,YUNO,0,0,0,,Kaptanımı da diğerlerini de kurtaracağım.
+Dialogue: 9,0:04:11.91,0:04:15.29,main,YUNO,0,0,0,,Krallığı kurtarıp Büyücü Kral olacağım.
+Dialogue: 9,0:04:16.64,0:04:20.12,main,YUNO,0,0,0,,Yani seni yeneceğim!
+Dialogue: 0,0:05:46.55,0:05:51.95,Ep Title,EPISODE TITLE,0,0,0,,{\c&HFBF3F9&\pos(319,96)}Yuno Grinberryall
+Dialogue: 9,0:05:53.40,0:05:55.25,italics,ZENON (INT),0,0,0,,Ne oluyor?
+Dialogue: 9,0:05:56.65,0:05:59.45,italics,ZENON (INT),0,0,0,,İki büyü kitabı mı var?
+Dialogue: 9,0:05:59.84,0:06:00.75,italics,ZENON (INT),0,0,0,,Noluyor...
+Dialogue: 9,0:06:01.86,0:06:03.05,italics,ZENON (INT),0,0,0,,Ne?!
+Dialogue: 9,0:06:09.05,0:06:11.47,italics,NARRATOR,0,0,0,,Maça Krallığı'nın kraliyet ailesi
+Dialogue: 9,0:06:12.05,0:06:16.15,italics,NARRATOR,0,0,0,,nesillerce aktarılan nadir büyülere sahipler.
+Dialogue: 9,0:06:17.96,0:06:20.11,italics,NARRATOR,0,0,0,,Babası Loyce, Güneş Büyüsüne sahipti.
+Dialogue: 9,0:06:22.06,0:06:24.14,italics,NARRATOR,0,0,0,,Annesi Ciel, Ay Büyüsüne sahipti
+Dialogue: 9,0:06:25.38,0:06:29.81,italics,NARRATOR,0,0,0,,Ve Yuno Grinberryall, varislerden birisi,
+Dialogue: 9,0:06:32.81,0:06:34.23,italics,NARRATOR,0,0,0,,Yıldız Büyüsüne sahip!
+Dialogue: 9,0:06:35.62,0:06:37.41,main,ZENON,0,0,0,,Sen...
+Dialogue: 9,0:06:38.05,0:06:40.29,main,ZENON,0,0,0,,Kraliyet Ailesinin çocuğusun!
+Dialogue: 9,0:06:40.78,0:06:45.92,main,BELL,0,0,0,,Gerçek Yuno ile tanışmış gibi hissediyorum.
+Dialogue: 9,0:06:46.69,0:06:47.48,main,YUNO,0,0,0,,Evet.
+Dialogue: 9,0:06:47.92,0:06:50.55,main,YUNO,0,0,0,,Yinede sadece Yıldız Büyüsü ile onu yenemeyiz.
+Dialogue: 9,0:06:51.08,0:06:54.10,main,YUNO,0,0,0,,Benim içimde güç biriktirmeye odaklan\NBell.
+Dialogue: 9,0:06:56.38,0:06:57.06,main,BELL,0,0,0,,Tamam!
+Dialogue: 9,0:07:00.20,0:07:02.56,main,YUNO,0,0,0,,İkiniz sayesinde zamanında gelebildim.
+Dialogue: 9,0:07:03.14,0:07:07.93,main,YUNO,0,0,0,,Kalanı bana bırakın. Gidin şifacı büyücü \Nbulun ve kendinizi iyileştirin.
+Dialogue: 9,0:07:08.87,0:07:13.00,main,FINRAL,0,0,0,,Bir tane Dört yapraklı Büyü \Nkitabı, ve bi tane daha...
+Dialogue: 9,0:07:13.41,0:07:17.33,main,LANGRIS,0,0,0,,Cidden, nesin sen?
+Dialogue: 9,0:07:18.60,0:07:22.33,main,YUNO,0,0,0,,Golden Dawn'ın Baş Kaptanıyım.
+Dialogue: 9,0:07:25.89,0:07:27.34,main,FINRAL,0,0,0,,Sana bırakıyoruz.
+Dialogue: 9,0:07:29.85,0:07:33.29,italics,YUNO (INT),0,0,0,,Yıldız Büyüsü: Quartile...
+Dialogue: 9,0:07:34.65,0:07:35.92,italics,YUNO (INT),0,0,0,,Scutum!
+Dialogue: 9,0:07:40.09,0:07:43.85,italics,ZENON (INT),0,0,0,,Benim oluşturduğum alandan \Nkaçman imkansız.
+Dialogue: 9,0:07:45.16,0:07:46.48,italics,YUNO (INT),0,0,0,,Yıldız Büyüsü...
+Dialogue: 9,0:07:47.52,0:07:49.11,italics,YUNO (INT),0,0,0,,Conjunction!
+Dialogue: 9,0:07:50.26,0:07:52.61,italics,ZENON (INT),0,0,0,,Yıldızlar arasında ışınlanabiliyor!
+Dialogue: 9,0:07:53.07,0:07:56.62,main,YUNO,0,0,0,,Bu sayfalar seni yenebileyim \Ndiye tek tek yazıldı!
+Dialogue: 9,0:07:57.75,0:07:58.99,italics,YUNO (INT),0,0,0,,Quartile...
+Dialogue: 9,0:08:00.62,0:08:01.75,italics,YUNO (INT),0,0,0,,Hasta!
+Dialogue: 9,0:08:05.38,0:08:11.52,main,YUNO,0,0,0,,Yaptığım hataların kötü olmadığını\Ngöstereceğim!
+Dialogue: 9,0:08:12.66,0:08:14.18,flashback,YUNO (FB),0,0,0,,Herkesi kurtaracağım.
+Dialogue: 9,0:08:14.18,0:08:17.75,flashback,YUNO (FB),0,0,0,,Krallığı kurtarıp Büyücü Kral olacağım.
+Dialogue: 9,0:08:18.88,0:08:20.47,main,ZENON,0,0,0,,Ben...
+Dialogue: 9,0:08:22.43,0:08:25.06,main,ZENON,0,0,0,,Seni ezmek istiyorum!
+Dialogue: 9,0:08:37.33,0:08:39.50,italics,YUNO/ZENON (INT),0,0,0,,Haklı olan benim!
+Dialogue: 9,0:08:46.21,0:08:48.54,italics,YUNO/ZENON (INT),0,0,0,,Kazanacak olan benim!
+Dialogue: 9,0:08:59.23,0:09:00.38,italics,YUNO (INT),0,0,0,,Yıldız Büyüsü...
+Dialogue: 9,0:09:01.06,0:09:02.31,italics,YUNO (INT),0,0,0,,Quartile...
+Dialogue: 9,0:09:06.51,0:09:07.78,italics,YUNO (INT),0,0,0,,Flagellum!
+Dialogue: 9,0:09:16.40,0:09:20.83,italics,ZENON (INT),0,0,0,,Kemik × Mekânsal Büyü...
+Dialogue: 9,0:09:21.63,0:09:24.61,italics,ZENON (INT),0,0,0,,Şeytan Kılıcı Dainsleif.
+Dialogue: 9,0:09:28.58,0:09:31.54,italics,ZENON (INT),0,0,0,,Mekân Yarılması!
+Dialogue: 9,0:09:33.41,0:09:35.09,italics,YUNO (INT),0,0,0,,Mekan dokusunu ikiye ayırdı.
+Dialogue: 9,0:09:35.50,0:09:36.72,italics,YUNO (INT),0,0,0,,Bundan sıyrılamam!
+Dialogue: 9,0:09:38.69,0:09:41.97,italics,YUNO (INT),0,0,0,,Kırılan yıldızları hızlıca yenileyemiyorum!
+Dialogue: 9,0:09:43.29,0:09:45.93,flashback,ELDEST BROTHER,0,0,0,,Zayıflar kolay ölür.
+Dialogue: 9,0:09:46.88,0:09:49.77,flashback,ELDEST BROTHER,0,0,0,,Hepsini korumak imkansız.
+Dialogue: 9,0:09:50.14,0:09:52.36,flashback,ELDEST BROTHER,0,0,0,,Bu durumda, bırakda geçici olarak \Nonlardan kurtulalım.
+Dialogue: 9,0:09:53.32,0:09:55.36,flashback,ELDEST BROTHER,0,0,0,,Sonra iyileştiririz.
+Dialogue: 9,0:09:55.61,0:09:58.36,flashback,ELDEST BROTHER,0,0,0,,Bu sefer, ölümsüz bedenlerde!
+Dialogue: 9,0:09:58.85,0:10:00.72,flashback,ELDEST BROTHER,0,0,0,,Şeytanlarımızın gücü ile,
+Dialogue: 9,0:10:00.72,0:10:06.87,flashback,ELDEST BROTHER,0,0,0,,biz dört Zogratis kardeşler büyülerimizi \Ninsanları yeniden yapmak için kullanabiliriz.
+Dialogue: 9,0:10:07.46,0:10:10.84,flashback,ELDEST BROTHER,0,0,0,,Ölümden korkmayan şanslı vatandaşlar...
+Dialogue: 9,0:10:10.84,0:10:14.38,flashback,ELDEST BROTHER,0,0,0,,Gerçekden barış dolu bir Maça Krallığı \Nkurmamıza izin verin!
+Dialogue: 9,0:10:17.09,0:10:22.44,italics,ZENON (INT),0,0,0,,Hepsi bu kadar... Maça Krallığı'nın onuru için!
+Dialogue: 9,0:10:25.37,0:10:27.88,italics,YUNO (INT),0,0,0,,Özel saldırımın zamanı geldi!
+Dialogue: 9,0:10:47.45,0:10:48.58,italics,YUNO (INT),0,0,0,,Mekansal
+Dialogue: 9,0:10:51.42,0:10:52.42,italics,ZENON (INT),0,0,0,,Ruh...
+Dialogue: 9,0:10:54.38,0:10:55.76,italics,YUNO (INT),0,0,0,,...Boreas!
+Dialogue: 9,0:10:54.38,0:10:55.76,italicstop,ZENON (INT),0,0,0,,...Yarılma!
+Dialogue: 9,0:11:17.74,0:11:20.45,italics,ZENON (INT),0,0,0,,Tüm yıldızları yok oldu.
+Dialogue: 9,0:11:21.35,0:11:24.28,italics,ZENON (INT),0,0,0,,ne savunma yapabilir nede kaçabilir.
+Dialogue: 9,0:11:24.90,0:11:28.44,italics,ZENON (INT),0,0,0,,Şeytan'ın kalbini yok etmesinin\Nbir yolu yok.
+Dialogue: 9,0:11:29.48,0:11:32.13,italics,ZENON (INT),0,0,0,,Bu sefer, gerçekden bitti.
+Dialogue: 9,0:11:36.94,0:11:38.25,italics,NARRATOR,0,0,0,,Azizler Sahnesi...
+Dialogue: 9,0:11:39.28,0:11:42.48,italics,NARRATOR,0,0,0,,ruh ve taşıyıcısı arasındaki bağ
+Dialogue: 9,0:11:42.48,0:11:46.57,italics,NARRATOR,0,0,0,,%100'e yakınlaştığında aktifleşir.
+Dialogue: 9,0:11:47.69,0:11:53.45,italics,NARRATOR,0,0,0,,Kendini ölümle aşık attığı bir\Nsavaşa sokan Yuno,
+Dialogue: 9,0:11:54.48,0:11:57.07,italics,NARRATOR,0,0,0,,Şeytanı yok edebilecek gücü edindi.
+Dialogue: 9,0:11:58.73,0:12:05.49,italics,ZENON (INT),0,0,0,,Aşırı güç karşısında, hiçbir şeyin anlamı yok!
+Dialogue: 9,0:12:05.74,0:12:10.25,main,ZENON,0,0,0,,Ben... Kazandım!
+Dialogue: 9,0:12:15.69,0:12:20.95,italics,NARRATOR,0,0,0,,Büyücü ne kadar güçlüyse o kadar yıldız doğar.
+Dialogue: 9,0:12:22.36,0:12:24.01,italics,YUNO (INT),0,0,0,,Tam tersi!
+Dialogue: 9,0:12:24.76,0:12:29.01,main,YUNO,0,0,0,, {\i1}Biz{\i0} kazandık demek istedin!
+Dialogue: 9,0:12:30.91,0:12:34.84,italics,YUNO (INT),0,0,0,,Zephyr'in Aziz Ruhu!
+Dialogue: 9,0:12:41.05,0:12:43.36,italics,ZENON (INT),0,0,0,,İlk tanıştığımız andan beri,
+Dialogue: 9,0:12:43.94,0:12:47.61,italics,ZENON (INT),0,0,0,,ortak bir yönümüzün olduğunu hissediyordum.
+Dialogue: 9,0:12:48.97,0:12:54.01,main,ZENON,0,0,0,,Bizi farklı yapan neydi?
+Dialogue: 9,0:12:58.18,0:12:59.37,main,YUNO,0,0,0,,Bana sorma.
+Dialogue: 9,0:13:01.21,0:13:03.10,main,YUNO,0,0,0,,Hala düşünüyorum.
+Dialogue: 9,0:13:03.93,0:13:06.01,main,YUNO,0,0,0,,Ona verdiğim sözü hala yerine getirmedim.
+Dialogue: 9,0:13:09.11,0:13:11.87,flashback,YOUNG ALLEN (FB),0,0,0,,Yani sanırım bu bizi rakip yapar!
+Dialogue: 9,0:13:13.27,0:13:16.65,flashback,YOUNG ALLEN (FB),0,0,0,,Bakalım kim Şef olacak!
+Dialogue: 9,0:13:27.97,0:13:31.16,main,ASTA,0,0,0,,N'oluyo be?! Mekan komple çöküyor!
+Dialogue: 9,0:13:34.19,0:13:36.48,main,NACHT,0,0,0,,Görünüşe göre Yuno Zenon'u yendi.
+Dialogue: 9,0:13:37.89,0:13:38.92,main,ASTA,0,0,0,,Yuno!
+Dialogue: 9,0:13:40.14,0:13:43.94,main,NACHT,0,0,0,,Demek oluyor ki Karanlık Üçlü'nün \Ntamamını öldürdük.
+Dialogue: 9,0:13:45.05,0:13:46.10,main,NACHT,0,0,0,,Neden hala...
+Dialogue: 9,0:13:46.83,0:13:49.20,main,NACHT,0,0,0,,Qliphoth'un ilerlemesi neden hala devam ediyor?
+Dialogue: 9,0:13:52.97,0:13:54.18,main,FLOGA,0,0,0,,Sıçayım!
+Dialogue: 9,0:13:54.53,0:13:58.43,main,FLOGA,0,0,0,,Öldürdükçe dahası geliyor!
+Dialogue: 9,0:14:00.17,0:14:01.44,main,MARX,0,0,0,,Büyücü Kral!
+Dialogue: 9,0:14:01.44,0:14:03.19,main,MARX,0,0,0,,Sorun nedir?
+Dialogue: 9,0:14:06.54,0:14:09.11,italics,JULIUS (INT),0,0,0,,Bir şeyler... Doğru değil...
+Dialogue: 9,0:14:10.04,0:14:13.98,main,JULIUS,0,0,0,,Devasa bir şey gelecekmiş gibi\Nhissettiriyor.
+Dialogue: 9,0:14:17.71,0:14:19.54,main,MORRIS,0,0,0,,Bu büyüleyiciydi.
+Dialogue: 9,0:14:19.54,0:14:22.82,main,MORRIS,0,0,0,,Rüya Büyüsü... Yenilmez bir büyü.
+Dialogue: 9,0:14:23.68,0:14:26.36,main,MORRIS,0,0,0,,Şeytanın gücü olursa öyle olurdu.
+Dialogue: 9,0:14:27.21,0:14:31.97,main,MORRIS,0,0,0,,Büyümü somut olmayan kavramları\Netkileyecek hale getirmemiştim!
+Dialogue: 9,0:14:32.41,0:14:35.65,italics,DOROTHY (INT),0,0,0,,Natch'ın şeytanının beni buraya\Ngetirmesine izin verdim
+Dialogue: 9,0:14:35.65,0:14:38.41,italics,DOROTHY (INT),0,0,0,,ama kimse bana bu herifin
+Dialogue: 9,0:14:38.98,0:14:41.26,italics,DOROTHY (INT),0,0,0,,böyle sorun yaratacağını söylememişti.
+Dialogue: 9,0:14:43.41,0:14:48.39,main,MORRIS,0,0,0,,Sonraki geçit açılana kadar seninle \Neğleneceğim.
+Dialogue: 9,0:14:49.13,0:14:55.24,main,MORRIS,0,0,0,,İlgimi çekmiyorsun, eğer ihanetinden\Ngeri dönersen, seni azad ederim Lotus.
+Dialogue: 9,0:14:56.10,0:15:00.07,main,LOTUS,0,0,0,,Ne yazıkki böyle bir şey olmayacak.
+Dialogue: 9,0:15:00.49,0:15:03.24,main,LOTUS,0,0,0,,Senin yaratmak istediğin dünyanın
+Dialogue: 9,0:15:03.24,0:15:06.65,main,LOTUS,0,0,0,,ailemin huzur içinde yaşayabileceği\Nbir şey olacağını sanmıyorum.
+Dialogue: 9,0:15:07.50,0:15:09.80,main,MORRIS,0,0,0,,Ailene düşkünsün, he?
+Dialogue: 9,0:15:09.80,0:15:12.76,main,MORRIS,0,0,0,,Benim artık ihtiyacım yok.
+Dialogue: 9,0:15:13.28,0:15:16.53,main,MORRIS,0,0,0,,Altı üstü bir elçiyim nasıl olsa.
+Dialogue: 9,0:15:17.25,0:15:20.66,main,MORRIS,0,0,0,,Üst Şeytan Lucifero için.
+Dialogue: 9,0:15:21.16,0:15:25.79,main,LUCHIFERO,0,0,0,,Dante'nin aksine, senin sebeplerin çok daha iyi.
+Dialogue: 9,0:15:27.54,0:15:32.89,main,LUCHIFERO,0,0,0,,Megicula benim yenileceğimi \Ndüşünüyordu sanırım
+Dialogue: 9,0:15:32.89,0:15:36.55,main,LUCHIFERO,0,0,0,,ama hepsi kobay faresine dönüştü.
+Dialogue: 9,0:15:37.63,0:15:40.82,main,LUCHIFERO,0,0,0,,İkinci geçit birazdan açılacak.
+Dialogue: 9,0:15:40.82,0:15:44.54,main,LUCHIFERO,0,0,0,,Açıldığında, ortaya çıkacağım.
+Dialogue: 9,0:15:45.18,0:15:48.54,main,MORRIS,0,0,0,,Qliphoth Ağacı'nı geliştirmek\N için büyümü kullandım.
+Dialogue: 9,0:15:48.54,0:15:51.37,main,MORRIS,0,0,0,,Artık karanlık üçlü'ye gerek kalmadı.
+Dialogue: 9,0:15:52.36,0:15:55.96,main,MORRIS,0,0,0,,Onların büyülerine ve canlarının çekirdeklerine\Nsahip olduğum sürece
+Dialogue: 9,0:15:55.96,0:15:58.01,main,MORRIS,0,0,0,,Cehennemin kapıları açılacak!
+Dialogue: 9,0:15:59.17,0:16:01.81,italics,DOROTHY (INT),0,0,0,,Yami... William!
+Dialogue: 9,0:16:05.28,0:16:07.57,main,MORRIS,0,0,0,,Burası olanları izlemek için en iyi yer.
+Dialogue: 9,0:16:07.96,0:16:10.88,italics,MORRIS (INT),0,0,0,,Modifikasyon Büyüsü: Operation.
+Dialogue: 9,0:16:11.27,0:16:14.31,main,MORRIS,0,0,0,,Şeytanların Kralı'nın ortaya \Nçıkışını beraber izleyelim.
+Dialogue: 9,0:16:14.31,0:16:16.82,main,MORRIS,0,0,0,,Hayatta kalirsan tabi.
+Dialogue: 9,0:16:17.21,0:16:21.58,main,LOTUS,0,0,0,,Adamım, bu berbat.
+Dialogue: 9,0:16:22.15,0:16:24.34,italics,LOTUS,0,0,0,,Normalde mola verirdim ama
+Dialogue: 9,0:16:25.48,0:16:28.86,italics,LOTUS,0,0,0,,koşup kaçamam, burada ölememde.
+Dialogue: 9,0:16:29.96,0:16:32.95,italics,LOTUS,0,0,0,,Evime gidip aileme kavuşacağım!
+Dialogue: 9,0:16:46.65,0:16:48.36,main,MORRIS,0,0,0,,O ses de ne?
+Dialogue: 9,0:16:57.77,0:16:59.59,main,GREY/VANESSA/GAUCHE/GORDON/HENRY,0,0,0,,Seni almaya geldik...
+Dialogue: 9,0:17:00.56,0:17:03.87,main,GREY/VANESSA/GAUCHE/GORDON/HENRY,0,0,0,,Kaptan Yami
+Dialogue: 9,0:17:06.88,0:17:09.13,main,GREY,0,0,0,,Çok fazla şey kırdık!
+Dialogue: 9,0:17:09.13,0:17:11.25,main,GAUCHE,0,0,0,,Kimin umrunda? Düşman üssündeyiz!
+Dialogue: 9,0:17:11.25,0:17:14.24,main,GORDON,0,0,0,,Hayır, daha önce Maça Krallığının kraliyet \Nailesinindi.
+Dialogue: 9,0:17:14.24,0:17:16.96,top,HENRY,0,0,0,,Öncelikle...
+Dialogue: 9,0:17:15.07,0:17:18.72,main,VANESSA,0,0,0,,Boş yapmayı kesin! Hadi gidip \Nkaptanımızı kurtaralım!
+Dialogue: 9,0:17:20.95,0:17:23.30,main,LOTUS,0,0,0,,Bikaç deli daha geldi.
+Dialogue: 9,0:17:23.30,0:17:24.89,main,LOTUS,0,0,0,,Canımı onlara borçluyum gerçi.
+Dialogue: 9,0:17:25.15,0:17:28.47,main,DOROTHY,0,0,0,,Güzel zamanlama, Black Bulls!
+Dialogue: 9,0:17:28.47,0:17:31.02,main,DOROTHY,0,0,0,,Sizleri tekrar görebildiğim için\Nmutluyum.
+Dialogue: 9,0:17:33.06,0:17:36.03,main,MORRIS,0,0,0,,Burada bir sürü etkileyici büyü var
+Dialogue: 9,0:17:36.03,0:17:39.16,main,MORRIS,0,0,0,,Dante'nin söylediği iki Arcane Stage\Nbüyücüsüyle beraber.
+Dialogue: 9,0:17:40.49,0:17:44.67,main,MORRIS,0,0,0,,Seni parçalamak rahatlatıcı olacak,\Nsabırsızlanıyorum!
+Dialogue: 9,0:17:45.29,0:17:48.76,main,VANESSA,0,0,0,,Büyün benzer de olsa \NKaranlık Üçlü'den değilsin!
+Dialogue: 9,0:17:48.76,0:17:50.09,main,VANESSA,0,0,0,,Kimsin sen?
+Dialogue: 9,0:17:51.29,0:17:52.99,main,GAUCHE,0,0,0,,Kim olduğu niye umrumuzda?
+Dialogue: 9,0:17:53.40,0:17:57.55,main,GAUCHE,0,0,0,,Kaptanımızın önündesin. \NÇekil yolumuzdan!
+Dialogue: 9,0:17:57.82,0:18:01.28,italics,MORRIS (INT),0,0,0,,Modifikasyon Büyüsü: Operation.
+Dialogue: 9,0:18:04.44,0:18:06.30,main,VANESSA,0,0,0,,Rouge'un gücü çalışmıyor!
+Dialogue: 9,0:18:06.30,0:18:08.73,main,MORRIS,0,0,0,,bu raddede, geliştirme büyüm
+Dialogue: 9,0:18:08.73,0:18:11.06,main,MORRIS,0,0,0,,soyut kavramlara bile müdahale edebiliyor.
+Dialogue: 9,0:18:11.70,0:18:15.52,italics,MORRIS (INT),0,0,0,,Size dokunduğum an, işiniz bitti.
+Dialogue: 9,0:18:22.84,0:18:26.33,flashback,OWEN (FB),0,0,0,,Yapının kendisi gerçekdende değişti.
+Dialogue: 9,0:18:26.85,0:18:29.71,flashback,OWEN (FB),0,0,0,,Daha önce hiç böyle bir büyü görmemiştim.
+Dialogue: 9,0:18:30.78,0:18:34.44,flashback,OWEN (FB),0,0,0,,Dönüştürme büyüsü sadece\Ngörüntüyü değiştiriyor.
+Dialogue: 9,0:18:34.89,0:18:37.34,flashback,OWEN (FB),0,0,0,,İsim koyacak olsaydım...
+Dialogue: 9,0:18:39.85,0:18:41.85,italics,GREY (INT),0,0,0,,Transmutasyon Büyüsü!
+Dialogue: 9,0:18:41.85,0:18:43.55,main,MORRIS,0,0,0,,Etkileyici!
+Dialogue: 9,0:18:43.55,0:18:44.85,italics,MORRIS (INT),0,0,0,,Onunla oynamak istiyorum!
+Dialogue: 9,0:18:44.85,0:18:48.60,main,MORRIS,0,0,0,,Hepsinden kaçabilir misin?
+Dialogue: 9,0:18:48.92,0:18:50.58,main,GREY,0,0,0,,Eek!
+Dialogue: 9,0:18:50.58,0:18:55.19,main,GREY,0,0,0,,Çok fazla odak gerektiriyor, bu yüzden\Ndönüşemiyorum! Çok utanç verici!
+Dialogue: 9,0:18:55.19,0:18:57.74,main,GAUCHE,0,0,0,,Bunun zamanı değil şimdi!
+Dialogue: 9,0:18:58.31,0:19:00.06,main,GAUCHE,0,0,0,,Sadece sus ve
+Dialogue: 9,0:19:00.81,0:19:02.12,main,GAUCHE,0,0,0,,bana bak!
+Dialogue: 9,0:19:02.96,0:19:04.24,italics,GAUCHE (INT),0,0,0,,Ayna büyüsü...
+Dialogue: 9,0:19:05.92,0:19:07.86,italics,GAUCHE (INT),0,0,0,,Ayna Ordusu!
+Dialogue: 9,0:19:08.17,0:19:10.74,main,NUMEROUS GREYS (INT),0,0,0,,Magic Conversion!
+Dialogue: 9,0:19:16.63,0:19:20.26,main,MORRIS,0,0,0,,En güçlü şeytan tarafından seçilmiştim.
+Dialogue: 9,0:19:20.26,0:19:22.89,main,MORRIS,0,0,0,,Bakalım bu büyü neler yapabiliyor.
+Dialogue: 9,0:19:23.52,0:19:27.42,italics,MORRIS (INT),0,0,0,,Yerçekimi Büyüsü: İblis Kral'ın Varlığı!
+Dialogue: 9,0:19:29.94,0:19:32.90,main,MORRIS,0,0,0,,Yerçekiminin yasalarını değşitiremezsin.
+Dialogue: 9,0:19:33.24,0:19:35.91,main,MORRIS,0,0,0,,Hadi bunu onları parçalamak için kullanalım.
+Dialogue: 9,0:19:36.71,0:19:40.50,main,HENRY,0,0,0,,O sırada,
+Dialogue: 9,0:19:40.92,0:19:45.84,main,HENRY,0,0,0,,hiçbir şeyi... koruyamadım
+Dialogue: 9,0:19:45.84,0:19:49.67,main,HENRY,0,0,0,,ama şimdi
+Dialogue: 9,0:19:49.67,0:19:50.91,main,GORDON,0,0,0,,Buradayım.
+Dialogue: 9,0:19:51.94,0:19:54.19,flashback,FINRAL (FB),0,0,0,,Gordon! Ailenin korkunç
+Dialogue: 9,0:19:54.19,0:19:56.14,flashback,FINRAL (FB),0,0,0,,evinden geldin mi?
+Dialogue: 9,0:19:56.14,0:19:59.02,flashback,GORDON (FB),0,0,0,,Geldim, artık herşey iyi olacak.
+Dialogue: 9,0:19:59.02,0:20:00.68,flashback,GORDON (FB),0,0,0,,Şimdi, gidip kaptanları kurtaralım.
+Dialogue: 9,0:19:56.60,0:19:59.80,top,FINRAL(FB),0,0,0,,Ne... Ha? N-nasıl yani?
+Dialogue: 9,0:20:00.68,0:20:03.55,flashback,FINRAL(FB),0,0,0,,Her zamanki gibi ne dediğini\Nanlayamıyoruz!
+Dialogue: 9,0:20:03.85,0:20:06.64,flashback,GORDON (FB),0,0,0,,Altı aylık araştırma ve antrenmanlarımdan\Nsonra, başardım.
+Dialogue: 9,0:20:07.53,0:20:10.08,flashback,GORDON (FB),0,0,0,,Zehri ilaca çevirdim.
+Dialogue: 9,0:20:11.35,0:20:15.69,main,GORDON,0,0,0,,Artık Lanet büyüm lanetleri güce dönüştürüyor!
+Dialogue: 9,0:20:16.25,0:20:18.44,italics,GORDON (INT),0,0,0,,Modifiye Zehir Laneti Büyüsü...
+Dialogue: 9,0:20:21.92,0:20:23.61,italics,GORDON (INT),0,0,0,,Lanetçinin Komşusu.
+Dialogue: 9,0:20:25.33,0:20:28.45,italics,HENRY (INT),0,0,0,,Şimdi kimin büyü gücünü\Nemeceğimi seçebiliyorum!
+Dialogue: 9,0:20:28.78,0:20:30.45,main,MORRIS,0,0,0,,Ne?
+Dialogue: 9,0:20:51.18,0:20:57.23,italics,MORRIS (INT),0,0,0,,Hmm? bu gerçek olamaz.\NMutlak güç sahibi benim!
+Dialogue: 9,0:21:01.47,0:21:05.50,main,MAGNA,0,0,0,,Hey! Siz ne yapıyorsunuz burada?
+Dialogue: 9,0:21:05.50,0:21:09.02,main,LUCK,0,0,0,,Bu garip. Nerde vakit kaybediyordunuz siz?
+Dialogue: 9,0:21:10.21,0:21:13.20,main,ASTA,0,0,0,,Duvara açtığınız koca delik sayesinde\Nkarşıya geçebildik!
+Dialogue: 9,0:21:14.38,0:21:16.78,main,ZORA,0,0,0,,Çöpleri dışarı çıkarırken işimiz uzadı.
+Dialogue: 9,0:21:16.78,0:21:19.73,main,NOELLE,0,0,0,,Hey, sizi evvelden beri görmüyorum!
+Dialogue: 9,0:21:19.73,0:21:21.88,main,NOELLE,0,0,0,,Endişelendiğimden değil ama
+Dialogue: 9,0:21:21.88,0:21:25.53,main,FINRAL,0,0,0,,olan onca şeye rağmen hepimiz buradayız.
+Dialogue: 9,0:21:25.53,0:21:27.93,main,FINRAL,0,0,0,,Yaralarımı sardığın için teşekkürler.
+Dialogue: 9,0:21:27.93,0:21:29.34,main,SECRE,0,0,0,,Rica ederim.
+Dialogue: 9,0:21:29.34,0:21:32.52,main,CHARMY,0,0,0,,Öncelikle, herkes yiyecek şeyler alsın!
+Dialogue: 9,0:21:33.04,0:21:37.99,main,MORRIS,0,0,0,,Doğru... Sayısız deney beni daha\Ngüçlü bir varlığa dönüştürdü.
+Dialogue: 9,0:21:37.99,0:21:42.78,main,MORRIS,0,0,0,,Şimdi Mutlak Şeytan Taşıyıcısı \Nyeteneklerine sahibim!
+Dialogue: 9,0:21:43.12,0:21:48.91,main,MORRIS,0,0,0,,Üst Şeytanın güçlerine sahibim!\NYapamayacağım hiçbir şey yok!
+Dialogue: 9,0:21:57.73,0:22:00.31,main,ASTA,0,0,0,,Yani sen düşmanın son şeytan taşıyıcısısın.
+Dialogue: 9,0:22:00.65,0:22:03.45,main,ASTA,0,0,0,,Elmas Krallığından Büyü uzmanı Morris\Nveya neysen işte.
+Dialogue: 9,0:22:04.77,0:22:06.87,main,ASTA,0,0,0,,Senin kimin nesi olduğun pek \Numrumuzda değil.
+Dialogue: 9,0:22:07.41,0:22:11.40,main,ASTA,0,0,0,,Sana diyeceğimiz tek şey!
+Dialogue: 9,0:22:12.87,0:22:17.04,main,BLACK BULLS,0,0,0,,Kaptanımızı bize geri ver!
+Dialogue: 9,0:22:17.04,0:22:20.04,main,,0,0,0,,
