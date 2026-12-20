@@ -1,0 +1,217 @@
+[Script Info]
+Title: pn-SomeSubs - Black Clover Season 2
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 640
+PlayResY: 360
+YCbCr Matrix: TV.601
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: italics,Trebuchet MS,25,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: main,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Ep Title,Trebuchet MS,24,&H0065A7CE,&H000000FF,&H64070805,&H000D1728,-1,-1,0,0,100,100,0,0,1,1,0,8,30,30,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:05.00,italics,ZORA (INT),0,0,0,,{\fs20\an7\fe162\b1\fad(400,400)\bord2\blur5\4a&HFF&\fnSweetest Cat Ever}\N{\pos(20,-2)\c&HFFFF00&\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&}ibrahimhilmiykr\N{\c&HFFFFFF&}Encode:{\c&HFFFF00&} AJAN\N{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&}Meowtelli \N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub
+Dialogue: 9,0:00:07.83,0:00:11.73,italics,ZORA (INT),0,0,0,,Aldığım tüm büyüyü... \NSağ yumruğuma yerleştirdim!
+Dialogue: 9,0:00:12.20,0:00:16.78,main,ZORA,0,0,0,,Faiziyle geri veriyorum, Şeytan Kral!
+Dialogue: 9,0:00:27.16,0:00:28.09,italics,LUCIFERO (INT),0,0,0,,Ah...
+Dialogue: 9,0:00:29.62,0:00:31.46,italics,LUCIFERO (INT),0,0,0,,Büyü Kitabı!
+Dialogue: 9,0:00:31.91,0:00:34.11,italics,LUCIFERO (INT),0,0,0,,Lanetli şey!
+Dialogue: 9,0:00:38.17,0:00:40.97,main,YAMI,0,0,0,,İyi iş, Zora! Nero!
+Dialogue: 9,0:00:42.25,0:00:44.17,main,YAMI,0,0,0,,Benim Kara Öküzlerim...
+Dialogue: 9,0:00:44.17,0:00:46.59,main,YAMI,0,0,0,,Zaten kendin görmüşsündür ama
+Dialogue: 9,0:00:46.59,0:00:48.65,main,YAMI,0,0,0,,Baya eğlenceliler, değil mi?
+Dialogue: 9,0:00:48.65,0:00:51.90,main,NACHT,0,0,0,,İtiraf etmek istemiyorum ama evet.
+Dialogue: 9,0:00:53.57,0:00:56.93,italics,NACHT (INT),0,0,0,,Tüm beklentilerimi yıkıp geçiyorlar.
+Dialogue: 9,0:00:59.70,0:01:03.91,italics,YAMI (INT),0,0,0,,Neden bilmiyorum ama... \NBüyü gücüyle dolup taşıyorum!
+Dialogue: 9,0:01:03.91,0:01:07.60,italics,NACHT (INT),0,0,0,,O saldırı Slotos'u yerdi.
+Dialogue: 9,0:01:07.60,0:01:09.54,italics,NACHT (INT),0,0,0,,Gimodelo, savaşabilir misin?
+Dialogue: 9,0:01:09.87,0:01:11.34,main,GIMODELO,0,0,0,,Bir yere kadar.
+Dialogue: 9,0:01:12.67,0:01:16.11,main,ZORA,0,0,0,,Nasıl bi'şey olduğunu\N göster onlara, patron.
+Dialogue: 9,0:01:16.11,0:01:17.22,main,SECRÉ,0,0,0,,Bol şans
+Dialogue: 9,0:01:19.74,0:01:23.89,main,YAMI,0,0,0,,Ekibim bu kadar ilerlediyse,\Nsanırım bizimde katılma vaktimiz.
+Dialogue: 9,0:01:24.15,0:01:26.23,main,YAMI,0,0,0,,Haksız mıyım, Baş Kaptan?
+Dialogue: 9,0:01:26.57,0:01:28.56,main,NACHT,0,0,0,,Kulağa iyi geliyor, Kaptan!
+Dialogue: 9,0:01:30.36,0:01:32.98,main,YAMI/NACHT (INT),0,0,0,,Tüm güçde Mana Alanı!
+Dialogue: 9,0:01:37.21,0:01:39.08,main,NACHT (INT),0,0,0,,Gölge Büyüsü x...
+Dialogue: 9,0:01:40.25,0:01:41.86,main,YAMI (INT)P,0,0,0,,...Karanlık Büyü...
+Dialogue: 9,0:01:43.33,0:01:45.40,main,YAMI/NACHT (INT),0,0,0,,...Çocuk Parkı!
+Dialogue: 9,0:01:57.30,0:01:59.40,main,GIMODELO,0,0,0,,Bu süper, Bay Nacht!
+Dialogue: 9,0:01:59.40,0:02:01.55,main,GIMODELO,0,0,0,,Gücün vücudumda\N aktığını hissedebiliyorum!
+Dialogue: 9,0:02:01.89,0:02:04.43,main,NACHT,0,0,0,,Evet, kabul etmekten nefret ediyorum!
+Dialogue: 9,0:02:05.65,0:02:08.54,italics,NACHT (INT),0,0,0,,Şeytan Birleşimi Canis X Felis!
+Dialogue: 9,0:02:12.31,0:02:14.48,italics,NACHT (INT),0,0,0,,Karanlık gölgeleri yayıyor.
+Dialogue: 9,0:02:15.40,0:02:17.45,italics,YAMI (INT),0,0,0,,Gölgeler karanlığı yaratıyor.
+Dialogue: 9,0:02:18.59,0:02:21.74,italics,YAMI/NACHT (INT),0,0,0,,Gölge ve karanlık arasındaki sonsuz uyum...
+Dialogue: 9,0:02:26.18,0:02:29.08,italics,YAMI (INT),0,0,0,,Dark Cloaked Deep Black Blade!
+Dialogue: 9,0:02:37.50,0:02:38.92,main,ADRAMMELECH,0,0,0,,Huh...
+Dialogue: 9,0:02:56.57,0:03:02.70,italics,LUCIFERO (INT),0,0,0,,İnsanların beni öldürmesi mümkün.
+Dialogue: 9,0:03:20.32,0:03:22.47,main,LUCIFERO,0,0,0,,Sizin farkınızdayım.
+Dialogue: 9,0:03:25.85,0:03:28.31,main,LUCIFERO,0,0,0,,Bu yüzden, sizi kökünden yok edeceğim.
+Dialogue: 9,0:03:28.31,0:03:32.70,main,LUCIFERO,0,0,0,,Siz, büyükleriniz, kardeşleriniz,
+Dialogue: 9,0:03:32.70,0:03:35.31,main,LUCIFERO,0,0,0,,Arkadaşlarınız, komşularınız...
+Dialogue: 9,0:03:35.56,0:03:41.32,main,LUCIFERO,0,0,0,,Tüm insanlığı yok edeceğim, sonuna kadar.
+Dialogue: 9,0:03:41.97,0:03:45.32,main,LUCIFERO,0,0,0,,Şuan sahip olduğum tüm gücü kullanarak!
+Dialogue: 9,0:03:45.92,0:03:48.49,main,YAMI,0,0,0,,Sanırım artık ciddileşiyor.
+Dialogue: 9,0:03:48.49,0:03:50.16,main,YAMI,0,0,0,,Bırak be!
+Dialogue: 9,0:03:50.49,0:03:55.25,main,YAMI,0,0,0,,Ama... Yapabildiğimiz \Nkadarını yaptık, siz ikiniz!
+Dialogue: 9,0:03:55.78,0:03:57.75,main,ASTA,0,0,0,,Sağol, Nero!
+Dialogue: 9,0:04:01.45,0:04:03.76,main,ASTA,0,0,0,,Baya hırpalanmışsın. İyi olacak mısın?
+Dialogue: 9,0:04:04.36,0:04:07.60,main,YUNO,0,0,0,,Bunu duymak isteyeceğim\Nson kişisin!
+Dialogue: 9,0:04:16.04,0:04:19.07,main,YAMI,0,0,0,,Hadi son dövüşümüzü yapalım!
+Dialogue: 9,0:04:19.61,0:04:20.86,main,ASTA,0,0,0,,Evet efendim!
+Dialogue: 0,0:05:46.55,0:05:51.95,Ep Title,EPISODE TITLE,0,0,0,,{\pos(310.86,65.29)\c&HFDFEFD&}Şeytanlar Kralı ve Büyüsüz Çocuklar
+Dialogue: 9,0:06:00.57,0:06:02.75,main,YAMI,0,0,0,,Hadi harekete geçin, çocuklar!
+Dialogue: 9,0:06:11.69,0:06:15.22,italics,NACHT (INT),0,0,0,,Tüm büyülerimizi toz ediyor!
+Dialogue: 9,0:06:16.05,0:06:19.19,italics,NACHT (INT),0,0,0,,Demek en güçlü Şeytan bu.
+Dialogue: 9,0:06:19.19,0:06:21.15,main,YAMI,0,0,0,,Şeytan Kral geldi!
+Dialogue: 9,0:06:21.53,0:06:25.07,main,YAMI,0,0,0,,Bizi soyup soğana çevirene kadar onu yenelim, sizi mallar!
+Dialogue: 9,0:06:26.84,0:06:29.26,main,ASTA (INT),0,0,0,,Şeytan Birleşmesi kullanmak dışında seçeneğimiz kalmadı.
+Dialogue: 9,0:06:29.26,0:06:32.01,main,ASTA (INT),0,0,0,,İki dakika kaldı... \NHadi yapalım şunu, Liebe!
+Dialogue: 9,0:06:32.42,0:06:33.30,main,LIEBE,0,0,0,,Anlaşıldı!
+Dialogue: 9,0:06:34.24,0:06:37.66,italics,LIEBE (INT),0,0,0,,Licita'nın intikamını alma vakti!
+Dialogue: 9,0:06:38.36,0:06:39.69,italics,ASTA/LIEBE (INT),0,0,0,,Şeytan Birleşmesi!
+Dialogue: 9,0:06:45.73,0:06:49.05,italics,NACHT (INT),0,0,0,,Ondan akan Anti-Büyü yeteneği karıncalanmalar yaratıyor...
+Dialogue: 9,0:06:49.32,0:06:51.90,italics,NACHT (INT),0,0,0,,Çocuk Parkı ile onu destekleyemem!
+Dialogue: 9,0:06:52.57,0:06:55.76,main,ASTA,0,0,0,,Şeytan-Kesen: Sonsuz Kesik!
+Dialogue: 9,0:07:00.73,0:07:03.71,main,LUCIFERO,0,0,0,,Sen en tehlikelilerisin
+Dialogue: 9,0:07:03.71,0:07:05.48,main,LUCIFERO,0,0,0,,Ama öldürmesi en kolay olanı!
+Dialogue: 9,0:07:08.49,0:07:10.74,italics,YAMI (INT),0,0,0,,Tch! Kesmesi eskisinden de zor!
+Dialogue: 9,0:07:17.49,0:07:18.37,italics,YAMI (INT),0,0,0,,Siktir!
+Dialogue: 9,0:07:22.73,0:07:25.67,main,YAMI,0,0,0,,Hey! Sende iki büyü kitabı var!
+Dialogue: 9,0:07:25.67,0:07:28.42,main,YAMI,0,0,0,,Kurtarış için sağol yakışıklı!
+Dialogue: 9,0:07:28.85,0:07:32.15,italics,NACHT (INT),0,0,0,,Şuan Lucifero'yu yenebilecek olanlar\Nsadece Yami ve Asta!
+Dialogue: 9,0:07:32.56,0:07:35.93,italics,NACHT (INT),0,0,0,,Yami tek kolla nasıl savaşacak?
+Dialogue: 9,0:07:35.93,0:07:39.00,italics,YUNO (INT),0,0,0,,Yıldız Büyüsü ile Asta'ya destek olamıyorum!
+Dialogue: 9,0:07:39.00,0:07:42.67,italics,YUNO (INT),0,0,0,,Unutmadan, yaralarıda daha\N tam iyileştirilemez!
+Dialogue: 9,0:07:49.85,0:07:50.94,italics,NACHT (INT),0,0,0,,Yami...
+Dialogue: 9,0:07:51.34,0:07:52.45,italics,YUNO (INT),0,0,0,,...Veya Asta...
+Dialogue: 9,0:07:53.23,0:07:54.76,italics,YUNO/NACHT (INT),0,0,0,,Kime oynamalıyız?!
+Dialogue: 9,0:08:27.75,0:08:32.47,italics,YUNO (INT),0,0,0,,Benim oyum sana, Kaptan Vangeance'ın Kılıcına sahip olana!
+Dialogue: 9,0:08:34.91,0:08:37.62,italics,LUCIFERO (INT),0,0,0,,Sağ mı sol mu?
+Dialogue: 9,0:08:38.11,0:08:41.12,italics,LUCIFERO (INT),0,0,0,,Nerden gelirlerse gelsinler, onları öldüreceğim.
+Dialogue: 9,0:08:53.06,0:08:55.72,italics,YAMI/NACHT (INT),0,0,0,, Doppleganger : Kombo Büyü!
+Dialogue: 9,0:09:08.57,0:09:10.15,main,LUCIFERO,0,0,0,,Bitti
+Dialogue: 9,0:09:12.54,0:09:14.81,italics,LIEBE (INT),0,0,0,,Üzgünüm, Licita...
+Dialogue: 9,0:09:24.43,0:09:25.93,italics,LIEBE (INT),0,0,0,,Bunların hepsi ne içindi?
+Dialogue: 9,0:09:26.64,0:09:32.92,italics,LIEBE (INT),0,0,0,,Licita öldürüldü ve tüm o \Nzamanı büyü kitabında geçirdim.
+Dialogue: 9,0:09:34.82,0:09:39.93,italics,LIEBE (INT),0,0,0,,Sonunda, Lucifero'yu \Nyenecek kadar güçlü değil miyim?
+Dialogue: 9,0:09:40.91,0:09:42.24,italics,LIEBE (INT),0,0,0,,Onlardan nefret ediyorum!
+Dialogue: 9,0:09:42.65,0:09:46.94,italics,LIEBE (INT),0,0,0,,Lucifero'yuda, kendimide... Affedemem!
+Dialogue: 9,0:09:48.16,0:09:50.69,italics,LIEBE (INT),0,0,0,,Büyüm olsaydı...
+Dialogue: 9,0:09:52.05,0:09:55.69,italics,LIEBE (INT),0,0,0,,Cehennemi terk etmemiş olsaydım...
+Dialogue: 9,0:09:56.95,0:10:00.33,italics,LIEBE (INT),0,0,0,,Benimle tanışmamış olsaydı...
+Dialogue: 9,0:10:09.71,0:10:13.45,italics,LIEBE (INT),0,0,0,,Licita ölmezdi!
+Dialogue: 9,0:10:15.18,0:10:18.34,main,LIEBE,0,0,0,,Özür dilerim... Çok özür dilerim!
+Dialogue: 9,0:10:18.34,0:10:25.86,main,LIEBE,0,0,0,,Anne... Çok özür dilerim... Özür dilerim!
+Dialogue: 9,0:10:37.34,0:10:38.41,flashback,LICITA (FB),0,0,0,,Sencede
+Dialogue: 9,0:10:38.80,0:10:40.62,flashback,LICITA (FB),0,0,0,,Bu kader değil mi?!
+Dialogue: 9,0:10:40.62,0:10:43.25,flashback,LICITA (FB),0,0,0,,Kesinlikle benim çocuğum olmalısın!
+Dialogue: 9,0:10:43.58,0:10:45.41,flashback,LICITA (FB),0,0,0,,Sen kötü biri değilsin!
+Dialogue: 9,0:10:45.97,0:10:49.61,flashback,LICITA (FB),0,0,0,,Beni yanlızlığın acısından kurtardın.
+Dialogue: 9,0:10:50.16,0:10:51.85,flashback,LICITA (FB),0,0,0,,Teşekkürler, Liebe!
+Dialogue: 9,0:10:55.85,0:10:58.80,main,ASTA,0,0,0,,Bunlar Liebe'nin...
+Dialogue: 9,0:11:03.36,0:11:06.76,flashback,LUCIFERO (FB),0,0,0,,İnsanların dünyasında insanlarla temas kurmayan
+Dialogue: 9,0:11:06.76,0:11:09.77,flashback,LUCIFERO (FB),0,0,0,,Bir şeytan olduğunu düşünmek...
+Dialogue: 9,0:11:09.77,0:11:13.27,flashback,LUCIFERO (FB),0,0,0,,Seni ararken biraz vakit geçirdiğim için mutluyum.
+Dialogue: 9,0:11:14.02,0:11:16.38,flashback,LICITA (FB),0,0,0,,Bir daha asla...
+Dialogue: 9,0:11:17.53,0:11:18.81,flashback,LICITA (FB),0,0,0,,Bırakmayacağım!
+Dialogue: 9,0:11:23.24,0:11:24.45,flashback,LICITA (FB),0,0,0,,Oğlumu almana...
+Dialogue: 9,0:11:24.95,0:11:26.69,flashback,LICITA (FB),0,0,0,,İzin vermeyeceğim!
+Dialogue: 9,0:11:29.67,0:11:32.71,flashback,LICITA (FB),0,0,0,,Yaşa, Liebe...
+Dialogue: 9,0:11:34.13,0:11:36.59,flashback,LICITA (FB),0,0,0,,Canım oğlum.
+Dialogue: 9,0:11:38.50,0:11:40.07,flashback,LIEBE (FB),0,0,0,,Anne!
+Dialogue: 9,0:11:48.50,0:11:51.05,main,YOUNG LIEBE,0,0,0,,Özür dilerim... Özür dilerim.
+Dialogue: 9,0:11:51.68,0:11:52.87,main,YOUNG ASTA,0,0,0,,Liebe...
+Dialogue: 9,0:11:53.85,0:11:57.98,main,YOUNG ASTA,0,0,0,,Böylesine acı çektiğini bilmiyordum.
+Dialogue: 9,0:12:04.41,0:12:08.29,main,YOUNG ASTA,0,0,0,,Büyü kullanamayan tek kişi olmak çok zordu.
+Dialogue: 9,0:12:09.19,0:12:12.40,main,YOUNG ASTA,0,0,0,,Ama... Bizi bir araya getiren şey buydu.
+Dialogue: 9,0:12:13.50,0:12:19.43,main,YOUNG ASTA,0,0,0,,Sinirin, hüznün ve acın bana güç verdi.
+Dialogue: 9,0:12:21.61,0:12:24.09,main,YOUNG ASTA,0,0,0,,Büyüsüz bir köylüyüm.
+Dialogue: 9,0:12:24.76,0:12:28.23,main,YOUNG ASTA,0,0,0,,Senin gücün sayesinde \Nbu kadar ilerleyebildim.
+Dialogue: 9,0:12:33.51,0:12:36.40,main,ASTA,0,0,0,,Seninle tanıştığım için minnettarım.
+Dialogue: 9,0:12:38.85,0:12:40.90,main,ASTA,0,0,0,,Hiçbir şeyim yok ama...
+Dialogue: 9,0:12:41.56,0:12:43.13,main,ASTA,0,0,0,,Seninle savaşmama izin ver!
+Dialogue: 9,0:12:44.17,0:12:46.74,main,ASTA,0,0,0,,Beraber başarabiliriz!
+Dialogue: 9,0:12:48.39,0:12:49.38,italics,LIEBE (INT),0,0,0,,Oh...
+Dialogue: 9,0:12:51.75,0:12:54.32,italics,LIEBE (INT),0,0,0,,Şuan, ben...
+Dialogue: 9,0:12:55.78,0:12:57.75,italics,LIEBE (INT),0,0,0,,Yanlız değilim!
+Dialogue: 9,0:13:04.02,0:13:06.41,italics,ASTA/LIEBE,0,0,0,,Hadi Kardeşim!
+Dialogue: 9,0:13:21.56,0:13:23.87,main,ASTA,0,0,0,,Şeytan Kral olman umrumda değil
+Dialogue: 9,0:13:24.25,0:13:25.81,main,ASTA,0,0,0,,Ne cürretle...
+Dialogue: 9,0:13:35.90,0:13:39.23,main,ASTA,0,0,0,,Kardeşimin annesini öldürürsün?!
+Dialogue: 9,0:13:43.47,0:13:44.75,italics,LUCIFERO (INT),0,0,0,,Buda ne?
+Dialogue: 9,0:13:45.99,0:13:50.31,italics,LUCIFERO (INT),0,0,0,,Hâlâ büyüsü olmaması lazım...
+Dialogue: 9,0:13:51.06,0:13:52.10,main,LUCIFERO,0,0,0,,Öl
+Dialogue: 9,0:14:03.11,0:14:04.77,main,ASTA,0,0,0,,Garip bi' his.
+Dialogue: 9,0:14:06.25,0:14:11.73,main,ASTA,0,0,0,,Önceden, her şey üst üste hissettiriyordu ama şimdi, her şey tam olması gerektiği gibi.
+Dialogue: 9,0:14:12.90,0:14:17.21,main,ASTA,0,0,0,,Mesele belirli öfkelerle alakalı değil.
+Dialogue: 9,0:14:17.83,0:14:21.82,main,ASTA,0,0,0,,Bildiğim tek şey, seni öldürmem gerektiği.
+Dialogue: 9,0:14:22.46,0:14:24.46,flashback,LICITA (FB),0,0,0,,Yaşa...
+Dialogue: 9,0:14:25.54,0:14:28.65,main,ASTA,0,0,0,,Seni öldürecek ve yaşayacağım!
+Dialogue: 9,0:14:32.15,0:14:37.10,italics,LUCIFERO (INT),0,0,0,,Dokunduğu şeylerin büyüsünü kapatıyor?!
+Dialogue: 9,0:14:37.89,0:14:39.56,main,LUCIFERO,0,0,0,,Güldürme beni!
+Dialogue: 9,0:14:46.53,0:14:50.14,main,ASTA,0,0,0,,Bunca zamandır gülünç olan sensin!
+Dialogue: 9,0:14:56.36,0:14:59.90,italics,NACHT (INT),0,0,0,,O... Tam bir Şeytan Birleşmesi mi?
+Dialogue: 9,0:15:03.11,0:15:05.42,flashback,YAMI (FB),0,0,0,,Eğlencelisin, evlat.
+Dialogue: 9,0:15:05.85,0:15:07.31,flashback,YAMI (FB),0,0,0,,Ekibime katıl
+Dialogue: 9,0:15:08.62,0:15:12.31,main,YAMI,0,0,0,,Evet... Harbiden eğlenceli çocuksun!
+Dialogue: 9,0:15:15.68,0:15:18.73,main,YAMI,0,0,0,,Hakla onu, Asta!
+Dialogue: 9,0:16:29.65,0:16:33.19,italics,ASTA (INT),0,0,0,,Şeytan birleşmesinin\N bitmesine beş saniye!
+Dialogue: 9,0:16:44.58,0:16:46.90,flashback,LICITA (FB),0,0,0,,Bir çocuğum vardı.
+Dialogue: 9,0:16:48.73,0:16:50.75,flashback,LICITA (FB),0,0,0,,Şimdi senin boylarındadır, Liebe.
+Dialogue: 9,0:16:51.27,0:16:54.01,flashback,LICITA (FB),0,0,0,,Sağlıklı doğduğunda, çok mutluydum.
+Dialogue: 9,0:16:58.46,0:16:59.70,flashback,LICITA (FB),0,0,0,,Ama şu an...
+Dialogue: 9,0:16:59.70,0:17:04.58,flashback,LICITA (FB),0,0,0,,Onu çevremde tutsaydım,\N hayatını çalmış olurdum.
+Dialogue: 9,0:17:08.08,0:17:10.09,flashback,LICITA (FB),0,0,0,,Onu bu yüzden bıraktım.
+Dialogue: 9,0:17:10.86,0:17:12.53,flashback,LICITA (FB),0,0,0,,Başarısız bir anneyim.
+Dialogue: 9,0:17:20.33,0:17:25.66,flashback,LICITA (FB),0,0,0,,Onunla duramam... Kollarıma bile saramam.
+Dialogue: 9,0:17:26.97,0:17:28.32,flashback,LICITA (FB),0,0,0,,Onu bir daha asla göremem.
+Dialogue: 9,0:17:29.07,0:17:29.89,flashback,LICITA (FB),0,0,0,,Ama...
+Dialogue: 9,0:17:31.28,0:17:34.21,flashback,LICITA (FB),0,0,0,,Yarın, ve sonraki gün...
+Dialogue: 9,0:17:35.66,0:17:39.28,flashback,LICITA (FB),0,0,0,,Her zaman, Her zaman ve sonsuza kadar...
+Dialogue: 9,0:17:42.91,0:17:44.29,flashback,LICITA (FB),0,0,0,,Onu her zaman seveceğim.
+Dialogue: 9,0:17:48.02,0:17:49.54,main,LUCIFERO,0,0,0,,Sen...
+Dialogue: 9,0:17:51.13,0:17:56.05,main,LUCIFERO,0,0,0,,Yoluma çıkan o iğrenç\N ve değersiz kadın... Sen O'sun...
+Dialogue: 9,0:18:33.79,0:18:37.04,main,ASTA,0,0,0,,Değersiz olan sensin!
+Dialogue: 9,0:18:53.10,0:18:55.41,main,ASTA,0,0,0,,Burada dur ve sürün.
+Dialogue: 9,0:18:57.60,0:19:00.88,main,ASTA/LIEBE,0,0,0,,Bizde mutlu mesut yaşayacağız!
+Dialogue: 9,0:19:02.34,0:19:04.11,italics,LUCIFERO (INT),0,0,0,,Bu olamaz...
+Dialogue: 9,0:19:04.78,0:19:06.79,italics,LUCIFERO (INT),0,0,0,,Aklım almıyor!
+Dialogue: 9,0:19:07.54,0:19:11.00,italics,LUCIFERO (INT),0,0,0,,Ben Lucifero'yum. Üst Şeytanların en güçlüsü.
+Dialogue: 9,0:19:11.00,0:19:15.79,italics,LUCIFERO (INT),0,0,0,,Tüm şeytanların üstünde,\N en güçlü büyüye sahibim.
+Dialogue: 9,0:19:16.38,0:19:20.30,italics,LUCIFERO (INT),0,0,0,,Beni yaralayabilen kimse olmamalı.
+Dialogue: 9,0:19:20.89,0:19:26.31,italics,LUCIFERO (INT),0,0,0,,Buna rağmen... Bu iki büyüsüz piç...
+Dialogue: 9,0:19:26.97,0:19:31.19,main,LUCIFERO,0,0,0,,Size kaybetmem imkansız!
+Dialogue: 9,0:19:33.77,0:19:37.86,italics,ASTA (INT),0,0,0,,O kadar şey yaptık ve hâlâ ölmedi!
+Dialogue: 9,0:19:37.86,0:19:44.87,italics,LIEBE (INT),0,0,0,,Yerçekimini etkisiz kılacak kadar\N Anti-Büyü sağlayamıyorum!
+Dialogue: 9,0:19:45.19,0:19:49.96,main,LUCIFERO,0,0,0,,Bir saniye bile olsa... \NNasıl bana yukardan bakarsınız?!
+Dialogue: 9,0:19:50.27,0:19:54.38,main,LUCIFERO,0,0,0,,Gücümün yarısı hâlâ Cehennemde.
+Dialogue: 9,0:19:54.62,0:19:58.46,main,LUCIFERO,0,0,0,,Tüm gücümü kullanmıyorum bile!
+Dialogue: 9,0:19:58.46,0:20:06.97,main,LUCIFERO,0,0,0,,Öyle olsaydım, siz haşereler asla... asla...
+Dialogue: 9,0:20:07.21,0:20:12.48,main,LUCIFERO,0,0,0,,Size yardım edecek kimse kalmadı! Sizi ezip püre yapacağım!
+Dialogue: 9,0:20:12.74,0:20:17.52,main,LUCIFERO,0,0,0,,En sonunda kaybettiniz! \NÇöpden başka bir şey değilsiniz!
+Dialogue: 9,0:20:25.55,0:20:28.33,main,LUCIFERO,0,0,0,,Sizi iğrenç böcekler!
+Dialogue: 9,0:20:28.77,0:20:30.83,main,YAMI/NACHT,0,0,0,,Şimdi ve şu anda...
+Dialogue: 9,0:20:30.83,0:20:33.33,main,YAMI/NACHT,0,0,0,,Sınırlarımızı aşacağız!
+Dialogue: 9,0:20:33.33,0:20:38.63,main,LUCIFERO,0,0,0,,Ne yaparsanız yapın, saldırmanızın yolu yok!
+Dialogue: 9,0:20:38.63,0:20:41.46,main,LUCIFERO,0,0,0,,O piç daha—
+Dialogue: 9,0:20:48.20,0:20:50.72,main,LUCIFERO,0,0,0,,Bu... Ne?
+Dialogue: 9,0:20:51.60,0:20:53.73,main,LUCIFERO,0,0,0,,Bu ne lan?!
+Dialogue: 9,0:20:53.73,0:20:55.42,main,LUCIFERO,0,0,0,,Nesin sen?!
+Dialogue: 9,0:21:03.15,0:21:07.62,main,YAMI,0,0,0,,Büyük Şeytan Kral bizim çocukdan korkuyor!
+Dialogue: 9,0:21:13.01,0:21:18.08,main,LUCIFERO,0,0,0,,Bidahakine! Bir dahaki görüşmemizde, yemin ederim sizi öldüreceğim!
+Dialogue: 9,0:21:18.08,0:21:22.70,main,LUCIFERO,0,0,0,,Gerçek gücümü kullanacağım! Yemin ederim...
+Dialogue: 9,0:21:31.32,0:21:33.82,main,YUNO,0,0,0,,"Bir dahakine" diye bir şey olmayacak.
+Dialogue: 9,0:21:33.82,0:21:36.64,main,YUNO,0,0,0,,Değil mi Asta?
+Dialogue: 9,0:21:57.79,0:21:59.56,main,ADRAMMELECH,0,0,0,,Huh...
+Dialogue: 9,0:22:11.66,0:22:13.49,italics,LIEBE (INT),0,0,0,,Sonunda intikamını aldım,
+Dialogue: 9,0:22:14.91,0:22:15.99,italics,LIEBE (INT),0,0,0,,Anne
+Dialogue: 9,0:22:15.99,0:22:18.99,italics,,0,0,0,,
