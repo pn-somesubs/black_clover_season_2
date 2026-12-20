@@ -1,0 +1,340 @@
+[Script Info]
+Title: pn-SomeSubs - Black Clover Season 2
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 640
+PlayResY: 360
+YCbCr Matrix: TV.601
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: main,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: italicstop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashback italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashbacktop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: flashbackitalicstop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: overlap,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: overlaptop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: overlap italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: sign_Arial,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,30,30,20,1
+Style: sign_ArialBlack,Arial Black,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,30,30,20,1
+Style: sign_CourierNew,Courier New,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,30,30,20,1
+Style: sign_ComicSansMS,Comic Sans MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,30,30,20,1
+Style: sign_Georgia,Georgia,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,30,30,20,1
+Style: sign_Impact,Impact,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,30,30,20,1
+Style: sign_TimesNewRoman,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,30,30,20,1
+Style: sign_TrebuchetMS,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,30,30,20,1
+Style: sign_Verdana,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,30,30,20,1
+Style: OP_ED,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,0
+Style: Default - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: flashbackitalics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Ep Title,Trebuchet MS,24,&H0065A7CE,&H000000FF,&H64070805,&H000D1728,-1,-1,0,0,100,100,0,0,1,1,0,8,30,30,75,1
+Style: sign_34238_338_Page_2_The_Boys_,Trebuchet MS,14,&H00FFFFF8,&H000000FF,&H002D2F36,&H000D1728,0,0,0,0,100,100,0,0,1,1,1,2,30,30,210,1
+Style: sign_33083_276_Petit_Clover_,Verdana,30,&H000E42D4,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,30,30,20,1
+Style: sign_33188_278_The_Mystery_of_t,Verdana,30,&H000E42D4,&H000000FF,&H00FFFFFF,&H001900B0,-1,0,0,0,100,100,0,0,1,3,3,5,30,30,18,1
+Style: sign_138_1_Black_Clover_is_,Trebuchet MS,24,&H00FFFFFD,&H000000FF,&H3220221D,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,30,30,20,1
+Style: sign_1785_19_Vice_Captain_of_,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,70,275,90,1
+Style: sign_5516_38_King_of_the_Clov,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32343232,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,30,30,105,1
+Style: sign_6102_39_Vetto_the_Despai,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32343232,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,108,362,129,1
+Style: sign_6102_40_Fana_the_Hateful,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32343232,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,395,81,76,1
+Style: sign_6730_49_Captain_of_the_A,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32343232,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,30,30,110,1
+Style: sign_7061_51_A_Team_Coral_Pea,Times New Roman,20,&H00FFFFFD,&H000000FF,&H320C0A05,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,30,30,150,1
+Style: sign_7198_131_Nean,Times New Roman,20,&H00F6F7FB,&H000000FF,&H00BCC5C7,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,336,254,134,1
+Style: sign_7198_132_Common_Realm,Times New Roman,24,&H00F6F7FB,&H000000FF,&H00BCC5C7,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,30,450,190,1
+Style: sign_7198_133_Kikka,Times New Roman,20,&H00F6F7FB,&H000000FF,&H00BCC5C7,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,265,315,260,1
+Style: sign_9194_75_Yay____Yay____,Times New Roman,24,&H00FFFFFD,&H000000FF,&H3220221D,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,30,30,20,1
+Style: sign_10111_106_Venue_for_the_Ro,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32343232,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,30,30,115,1
+Style: sign_11720_132_Bell_,Times New Roman,30,&H00FFFFFD,&H000000FF,&H3220221D,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,235,30,70,1
+Style: sign_12339_133_Finnes_Calmreich,Times New Roman,30,&H00FFFFFD,&H000000FF,&H3220221D,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,30,30,75,1
+Style: sign_13177_157_1st_Class_Interm,Times New Roman,11,&H00FFFFFD,&H000000FF,&H322E312E,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,15,424,80,1
+Style: sign_13177_158_4th_Class_Senior,Times New Roman,11,&H00FFFFFD,&H000000FF,&H322E312E,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,230,250,80,1
+Style: sign_13177_159_1st_Class_Interm,Times New Roman,11,&H00FFFFFD,&H000000FF,&H322E312E,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,415,30,80,1
+Style: sign_14555_151_4_years_ago,Times New Roman,28,&H00FFFFFD,&H000000FF,&H322E312E,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,30,30,85,1
+Style: sign_15736_152_Sandler,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,60,505,205,1
+Style: sign_15736_154_Solid,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,135,455,225,1
+Style: sign_15736_155_O_Team,Times New Roman,24,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,110,440,60,1
+Style: sign_15736_156_En___Noelle___Yu,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,395,70,205,1
+Style: sign_16031_175_The_Eye_of_the_M,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32343232,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,30,30,115,1
+Style: sign_16031_176_Sally,Times New Roman,26,&H00FFFFFD,&H000000FF,&H32343232,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,30,350,75,1
+Style: sign_16031_177_Rades,Times New Roman,26,&H00FFFFFD,&H000000FF,&H32343232,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,335,30,75,1
+Style: sign_17323_210_Also_got_in_thro,Times New Roman,24,&H000B0B0B,&H000000FF,&H00FFFFFF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,9,159,156,20,1
+Style: sign_18699_183_Luck_s_High_Mana,Times New Roman,26,&H00F1F1F1,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,0,0,2,30,30,20,1
+Style: sign_18752_184_High_Mana_Detect,Times New Roman,30,&H00F1F1F1,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,7,195,30,130,1
+Style: sign_19376_197_Fate_Manipulatio,Times New Roman,16,&H00F1F1F1,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,0,134,20,1
+Style: sign_19376_198_Fate_Manipulatio,Times New Roman,30,&H00F1F1F1,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,7,121,0,20,1
+Style: sign_19376_197_F_a_t_e___M_a_n_,Times New Roman,19,&H00F1F1F1,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,492,130,20,1
+Style: sign_19376_201_A_b_s_o_l_u_t_e_,Times New Roman,19,&H00F1F1F1,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,100,477,18,1
+Style: sign_21447_269_Mage_Attendant_t,Times New Roman,16,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,30,310,95,1
+Style: sign_21447_270_1st_Class_Interm,Times New Roman,16,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,355,30,95,1
+Style: sign_22029_222_Wimpy,Arial,30,&H00171816,&H000000FF,&H00EEEDED,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,7,40,30,40,1
+Style: sign_22078_223_Carefree,Arial,30,&H00171816,&H000000FF,&H00EEEDED,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,6,40,30,20,1
+Style: sign_24182_226_Member_of_the_Pu,Times New Roman,20,&H00FFFFFD,&H000000FF,&H320C0A05,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,30,30,115,1
+Style: sign_25640_274_Group_1_En_Ringa,Times New Roman,24,&H00FFFFFD,&H000000FF,&H320C0A05,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,40,30,125,1
+Style: sign_32950_385_Halt_,Times New Roman,30,&H00332E32,&H000000FF,&H00DADEE2,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,360,30,20,1
+Style: sign_33089_334_Bulls,Verdana,30,&H0007A0E4,&H000000FF,&H32213F6F,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,6,30,30,20,1
+Style: sign_33137_335_Hello__we_re_Gor,Trebuchet MS,24,&H00FFFFFD,&H000000FF,&H3220221D,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,30,30,20,1
+Style: sign_33018_294_Sa,Verdana,30,&H00161622,&H000000FF,&H32213F6F,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,0,0,2,45,30,275,1
+Style: sign_33018_295_Rii,Verdana,30,&H00161622,&H000000FF,&H32213F6F,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,0,0,1,480,30,130,1
+Style: sign_33090_345_Part_1_,Verdana,30,&H00161622,&H000000FF,&H32213F6F,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,0,0,2,262,262,275,1
+Style: sign_33126_298_Shi,Verdana,30,&H00161622,&H000000FF,&H32213F6F,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,0,0,2,30,30,275,1
+Style: sign_33126_299_Rii,Verdana,30,&H00161622,&H000000FF,&H32213F6F,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,0,0,1,465,30,130,1
+Style: sign_33236_349_Luck,Trebuchet MS,30,&H00000100,&H000000FF,&H32EDEFEF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,30,30,115,1
+Style: sign_33248_350_Ahaha_,Verdana,30,&H00161622,&H000000FF,&H32EDEFEF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,9,30,30,20,1
+Style: sign_33332_352_Rucksack,Verdana,30,&H00161622,&H000000FF,&H32EDEFEF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,7,30,30,20,1
+Style: sign_33427_257_Weaken__Naeru_,Trebuchet MS,30,&H00000100,&H000000FF,&H32EDEFEF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,30,30,20,1
+Style: sign_32992_374_gLaMoUr_WoRlD,Verdana,30,&H00A787ED,&H000000FF,&H001A1E4B,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,84,404,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:10.00,Ep Title,,0,0,0,,{\fs25\an7\fe162\b\fad(400,400)\bord2\blur5\shad\4c&H000000&\4a&HFF&\fnSweetest Cat Ever}\N{\pos(20,-2)}{\c&HFFFF00&}{\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\pos(60,63)}{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} ibrahimhilmiykr\N{\pos(60,111)}{\c&HFFFFFF&}Encode:{\c&HFFFF00&} AJAN\N{\pos(60,111)}{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} Hatrika\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub
+Dialogue: 0,0:01:24.54,0:01:29.94,Ep Title,EPISODE TITLE,0,0,0,,{\c&HF8FBFD&}Partner
+Dialogue: 0,0:01:45.80,0:01:47.25,italics,CHARLOTTE (INT),0,0,0,,Bu canavar...
+Dialogue: 0,0:01:47.25,0:01:49.17,italics,CHARLOTTE (INT),0,0,0,,Bu yerçekimi...
+Dialogue: 0,0:01:49.17,0:01:52.59,italics,CHARLOTTE (INT),0,0,0,,Kaptan seviyesinde büyücü şövalyeler\N olmamıza rağmen.
+Dialogue: 0,0:01:52.59,0:01:55.72,italics,CHARLOTTE (INT),0,0,0,,Rill'in desteği olmadan savaşamazdık bile.
+Dialogue: 0,0:02:00.01,0:02:01.01,main,MEREOLEONA,0,0,0,,Hıh.
+Dialogue: 0,0:02:01.01,0:02:03.76,main,MEREOLEONA/JACK,0,0,0,,Gönder gelsin!
+Dialogue: 0,0:02:15.13,0:02:16.03,main,JACK,0,0,0,,N-
+Dialogue: 0,0:02:22.78,0:02:24.03,italics,MEREOLEONA (INT),0,0,0,,Yanmayacak!
+Dialogue: 0,0:02:24.03,0:02:25.54,italics,JACK (INT),0,0,0,,Onu kesememde!
+Dialogue: 0,0:02:25.54,0:02:29.03,italics,MEREOLEONA/JACK (INT),0,0,0,,Öyle bir güç ki...
+Dialogue: 0,0:02:36.89,0:02:37.97,main,LUCIFERO,0,0,0,,Anlamsız.
+Dialogue: 0,0:02:59.43,0:03:00.86,main,LUCIFERO,0,0,0,,Anlamsız.
+Dialogue: 0,0:03:15.77,0:03:18.37,main,DOROTHY,0,0,0,,Rüyalar dünyasına hoş geldiniz!
+Dialogue: 0,0:03:22.35,0:03:23.53,main,LUCIFERO,0,0,0,,Anlamsız.
+Dialogue: 0,0:03:45.20,0:03:49.95,italics,SEKKE (INT),0,0,0,,O-O-O-Onlar Yonca \NKrallığı'nın en güçlü Şovalyeleri...
+Dialogue: 0,0:03:49.95,0:03:52.09,italics,SEKKE (INT),0,0,0,,Ve ona dokunamıyorlar bile!
+Dialogue: 0,0:03:52.71,0:03:56.14,italics,SEKKE (INT),0,0,0,,O-O nasıl bi' güç öyle?!
+Dialogue: 0,0:03:57.93,0:04:00.35,italics,SEKKE (INT),0,0,0,,B-Ben bile...
+Dialogue: 0,0:04:00.35,0:04:03.34,italics,SEKKE (INT),0,0,0,,B-B-Bu herifi yenmenin \Nbi yolu olmadığını...
+Dialogue: 0,0:04:06.82,0:04:08.97,italics,SEKKE (INT),0,0,0,,Anladım!
+Dialogue: 0,0:04:09.57,0:04:16.02,main,LUCIFERO,0,0,0,,İnsanların benimle savaşmaya \Ncürret etmesi ne iğrenç.
+Dialogue: 0,0:04:16.45,0:04:21.36,main,LUCIFERO,0,0,0,,Yapmanız gereken tek şey çaresizce ayaklarıma kapanmak.
+Dialogue: 0,0:04:21.81,0:04:25.13,main,MEREOLEONA,0,0,0,,Üzgünüm ama yapmayacağız.
+Dialogue: 0,0:04:33.12,0:04:37.92,main,MEREOLEONA,0,0,0,,Senin ne kadar aşşağında olsak da...
+Dialogue: 0,0:04:38.41,0:04:42.02,main,CAPTAINS,0,0,0,,...bize en güçlüler ünvanı verildi!
+Dialogue: 0,0:04:45.93,0:04:51.60,main,ASTA,0,0,0,,Sanki Büyücü Şövalyelerin ne kadar harika olduklarını anlayabilecekmişin gibi!
+Dialogue: 0,0:04:55.24,0:04:56.41,italics,ASTA (INT),0,0,0,,Iskaladım...
+Dialogue: 0,0:05:04.45,0:05:05.86,main,LUCIFERO,0,0,0,,Sen...
+Dialogue: 0,0:05:06.14,0:05:09.20,main,LUCIFERO,0,0,0,,Aciz ucube!
+Dialogue: 0,0:05:14.46,0:05:17.88,main,LUCIFERO,0,0,0,,Çöp! Büyüsüz Ucube!
+Dialogue: 0,0:05:17.88,0:05:20.02,main,LUCIFERO,0,0,0,,Bana dokunmaya nasıl cürret edersin?!
+Dialogue: 0,0:05:32.98,0:05:35.48,italics,CHARLOTTE (INT),0,0,0,,Asta'nın! Anti-Büyü'sü işe yarıyor!
+Dialogue: 0,0:05:36.33,0:05:38.65,italics,DOROTHY (INT),0,0,0,,Asta'yı koruyun ve yardımcı olun!
+Dialogue: 0,0:05:44.55,0:05:46.65,main,LUCIFERO,0,0,0,,Yolumdan çık.
+Dialogue: 0,0:06:00.02,0:06:04.09,main,JACK,0,0,0,,Köylü bebenin beni küçük \Ndüşürmesine izin veremem!
+Dialogue: 0,0:06:04.92,0:06:07.42,main,LUCIFERO,0,0,0,,İnatçı haşere.
+Dialogue: 0,0:06:09.68,0:06:10.91,main,LUCIFERO,0,0,0,,Toz ol.
+Dialogue: 0,0:06:12.55,0:06:16.77,main,NOZEL,0,0,0,,Bu köylü benim gibi\N bir soyluya bir şey öğretti...
+Dialogue: 0,0:06:17.76,0:06:22.15,main,NOZEL,0,0,0,,Herkesin kendinden \Nüstünlerle savaşabileceğini!
+Dialogue: 0,0:06:22.93,0:06:24.02,main,LUCIFERO,0,0,0,,Kes sesini.
+Dialogue: 0,0:06:28.54,0:06:32.49,main,FUEGOLEON/MEREOLEONA,0,0,0,,Asta'nın geleceğini \Ndört gözle bekliyorum...
+Dialogue: 0,0:06:32.77,0:06:34.59,main,FUEGOLEON,0,0,0,,...büyücü şövalye olarak!
+Dialogue: 0,0:06:32.79,0:06:33.99,main,MEREOLEONA,0,0,0,,...avım olarak!
+Dialogue: 0,0:06:37.85,0:06:38.75,main,LUCIFERO,0,0,0,,Sessizlik.
+Dialogue: 0,0:06:39.32,0:06:40.75,main,LUCIFERO,0,0,0,,Rahatsız edicisiniz.
+Dialogue: 0,0:06:57.46,0:06:58.56,main,LUCIFERO,0,0,0,,Yok olun.
+Dialogue: 0,0:07:11.34,0:07:16.28,main,ADRAMMELECH,0,0,0,,Savaşabilmelerinin tek \Nsebebi o şatonun büyüsüydü.
+Dialogue: 0,0:07:17.14,0:07:19.61,main,ADRAMMELECH,0,0,0,,Beklediğimden uzun dayandılar.
+Dialogue: 0,0:07:19.61,0:07:21.86,main,ADRAMMELECH,0,0,0,,ama sonuçda onlar da sadece insan.
+Dialogue: 0,0:07:22.19,0:07:24.60,main,ADRAMMELECH,0,0,0,,Oyun bitti.
+Dialogue: 0,0:07:27.22,0:07:28.44,main,LUCIFERO,0,0,0,,Bu o...
+Dialogue: 0,0:07:29.72,0:07:33.61,main,LUCIFERO,0,0,0,,Bunlara sebep olan o pislik ucube.
+Dialogue: 0,0:07:41.16,0:07:42.36,main,LUCIFERO,0,0,0,,Öl.
+Dialogue: 0,0:07:52.91,0:07:54.29,main,YUNO,0,0,0,,Sonunda...
+Dialogue: 0,0:07:54.82,0:07:58.20,main,YUNO,0,0,0,,Bana borçlusun, Asta!
+Dialogue: 0,0:08:01.52,0:08:04.06,italics,SEKKE (INT),0,0,0,,Neden başıma bunlar geliyor?!
+Dialogue: 0,0:08:04.39,0:08:06.48,italics,SEKKE (INT),0,0,0,,Hepsi kralın suçu!
+Dialogue: 0,0:08:06.48,0:08:08.96,italics,SEKKE (INT),0,0,0,,Bu cehennemde sıkışacak ne yaptım?
+Dialogue: 0,0:08:09.67,0:08:11.47,italics,SEKKE (INT),0,0,0,,Efsane şeytan...
+Dialogue: 0,0:08:11.77,0:08:13.72,italics,SEKKE (INT),0,0,0,,Canavarlar ordusu...
+Dialogue: 0,0:08:14.39,0:08:17.22,italics,SEKKE (INT),0,0,0,,Daha da büyük canavarlar kütlesi!
+Dialogue: 0,0:08:17.22,0:08:19.06,italics,SEKKE (INT),0,0,0,,En sonunda da,
+Dialogue: 0,0:08:19.37,0:08:23.23,italics,SEKKE (INT),0,0,0,,Her kaptanı tek başına indiren Canavarlar Kralı!
+Dialogue: 0,0:08:23.92,0:08:26.17,italics,SEKKE (INT),0,0,0,,Öleceğim... Öleceğim!
+Dialogue: 0,0:08:26.17,0:08:28.57,italics,SEKKE (INT),0,0,0,,Bu şeyi yenmemizin imkanı yok.
+Dialogue: 0,0:08:28.97,0:08:31.54,italics,SEKKE (INT),0,0,0,,Buna rağmen... Buna rağmen...
+Dialogue: 0,0:08:32.93,0:08:35.37,italics,SEKKE (INT),0,0,0,,Nasıl hala savaşmaya çalışıyorlar?
+Dialogue: 0,0:08:36.64,0:08:38.33,main,LUCIFERO,0,0,0,,O ucube...
+Dialogue: 0,0:08:39.97,0:08:41.25,main,LUCIFERO,0,0,0,,Getir onu buraya.
+Dialogue: 0,0:08:41.25,0:08:42.64,italics,YUNO,0,0,0,,Birleşme.
+Dialogue: 0,0:08:46.23,0:08:47.20,main,SEKKE,0,0,0,,Eek!
+Dialogue: 0,0:08:53.72,0:08:56.01,italics,YUNO (INT),0,0,0,,Temas ettim ama kesemiyorum!
+Dialogue: 0,0:08:56.01,0:08:59.79,italics,YUNO (INT),0,0,0,,Bu Zenon'la olduğu gibi değil.\NSadece saf, basit...
+Dialogue: 0,0:08:59.79,0:09:02.98,italics,YUNO (INT),0,0,0,,Büyülerinin güç farkı çok fazla!
+Dialogue: 0,0:09:12.41,0:09:13.86,main,ADRAMMELECH,0,0,0,,Huh...
+Dialogue: 0,0:09:18.57,0:09:22.37,italics,LUCIFERO (INT),0,0,0,,Bu kadının büyüsü gittikce büyüyor.
+Dialogue: 0,0:09:22.37,0:09:26.22,main,MEREOLEONA,0,0,0,,Savaş alanına hoş geldin,\Nİki Numaralı Ucube!
+Dialogue: 0,0:09:26.22,0:09:27.25,main,MEREOLEONA,0,0,0,,Hadi yapalım şu işi!
+Dialogue: 0,0:09:27.25,0:09:28.00,main,YUNO,0,0,0,,Evet!
+Dialogue: 0,0:09:32.33,0:09:35.65,italics,SEKKE (INT),0,0,0,,H-Hareket edebiliyorum! Onun büyüsü sayesinde mi acaba?
+Dialogue: 0,0:09:35.99,0:09:39.03,italics,SEKKE (INT),0,0,0,,Aynı anda katıldık ama o da neydi öyle?!
+Dialogue: 0,0:09:39.59,0:09:42.76,italics,SEKKE (INT),0,0,0,,Dört-Yapraklı büyü kitabı \Nve dahası da mı var?!
+Dialogue: 0,0:09:42.76,0:09:45.42,italics,SEKKE (INT),0,0,0,,Duyduğuma göre Maça \NKrallığının Prensi mi neymiş.
+Dialogue: 0,0:09:45.42,0:09:48.27,italics,SEKKE (INT),0,0,0,,Demek ki doğuştanmış. Evet.
+Dialogue: 0,0:09:48.86,0:09:52.27,italics,SEKKE (INT),0,0,0,,Buradaki Soylu çıtırı kurtaracağım!
+Dialogue: 0,0:09:52.54,0:09:56.53,main,SEKKE,0,0,0,,A-ha! Bu işi onlara bırakıp hemen tüyelim!
+Dialogue: 0,0:09:56.53,0:10:00.07,main,SEKKE,0,0,0,,Ben, Sekke, Kral tarafından biliniyorum,
+Dialogue: 0,0:10:00.07,0:10:01.29,main,SEKKE,0,0,0,,yani seni korumalıyı—
+Dialogue: 0,0:10:02.23,0:10:05.79,main,SEKKE,0,0,0,,Ha? Bekle, ne yapıyorsun?
+Dialogue: 0,0:10:05.79,0:10:09.95,italics,SEKKE (INT),0,0,0,,O-O-O-O Salak mı?! O şey burada olduğumuzu anlayacak!
+Dialogue: 0,0:10:09.95,0:10:13.27,main,SEKKE,0,0,0,,Onu sonra da iyileştirebilirsin!\N Hadi gidelim burd-
+Dialogue: 0,0:10:13.27,0:10:14.42,main,MIMOSA,0,0,0,,Lütfen...
+Dialogue: 0,0:10:14.83,0:10:16.92,main,MIMOSA,0,0,0,,Sessiz olabilir misin?
+Dialogue: 0,0:10:18.89,0:10:23.60,italics,MIMOSA (INT),0,0,0,,Ben bile şu an Asta ile\N kaçmak istiyorum...
+Dialogue: 0,0:10:24.34,0:10:28.12,italics,MIMOSA (INT),0,0,0,,Ama Asta bunu istemez!
+Dialogue: 0,0:10:28.79,0:10:31.10,italics,MIMOSA (INT),0,0,0,,Onun istediği...
+Dialogue: 0,0:10:33.67,0:10:36.86,italics,SEKKE (INT),0,0,0,,Onun derdi ne?
+Dialogue: 0,0:10:37.47,0:10:38.86,italics,SEKKE (INT),0,0,0,,Asta ile
+Dialogue: 0,0:10:41.03,0:10:42.32,italics,SEKKE (INT),0,0,0,,olayı ne onun?
+Dialogue: 0,0:10:49.20,0:10:53.09,italics,SEKKE (INT),0,0,0,,Evdeyken, her konuda bir numaraydım.
+Dialogue: 0,0:10:53.45,0:10:55.29,italics,SEKKE (INT),0,0,0,,Her şey tıkırındaydı.
+Dialogue: 0,0:10:56.11,0:10:56.98,flashback,SEKKE (FB),0,0,0,,Ba-ha!
+Dialogue: 0,0:10:57.64,0:10:59.57,flashback,SEKKE'S FRIEND 1 (FB),0,0,0,,Harikasın, Sekke!
+Dialogue: 0,0:10:59.57,0:11:02.15,flashback,SEKKE'S FRIEND 1 (FB),0,0,0,,Ben burada ailemin işini devam ettireceğim ve elimden gelenin en iyisini yapacağım.
+Dialogue: 0,0:11:02.15,0:11:04.30,flashback,SEKKE'S FRIEND 2 (FB),0,0,0,,Kız arkadaşımı mutlu edeceğim.
+Dialogue: 0,0:11:04.60,0:11:09.80,flashback italics,SEKKE (INT)(FB),0,0,0,,Sizi ahmaklar. Benide bu kötü \Nhayatınıza çekmeyin.
+Dialogue: 0,0:11:13.60,0:11:14.91,italics,SEKKE (INT),0,0,0,,Bu..
+Dialogue: 0,0:11:15.59,0:11:17.32,italics,SEKKE (INT),0,0,0,,Hepsi onun suçu!
+Dialogue: 0,0:11:21.39,0:11:23.95,italics,SEKKE (INT),0,0,0,,Onunla hiç tanışmasaydım!
+Dialogue: 0,0:11:30.18,0:11:34.57,flashback italics,SEKKE (INT)(FB),0,0,0,,Niye Kraliyet Şövalyeleri \NSınavına girmek zorundayım ki?!
+Dialogue: 0,0:11:35.02,0:11:36.00,flashback,ASTA (FB),0,0,0,,Ha*
+Dialogue: 0,0:11:36.74,0:11:39.68,flashback,ASTA (FB),0,0,0,,Hey, Sen Bah-ha sın! yani, Sekke!
+Dialogue: 0,0:11:39.68,0:11:40.34,flashback italics,SEKKE (INT)(FB),0,0,0,,Hı?
+Dialogue: 0,0:11:40.34,0:11:43.72,flashback,ASTA (FB),0,0,0,,Anladım. Senin mal olduğunu sanmıştım...
+Dialogue: 0,0:11:43.72,0:11:44.59,flashback,SEKKE (FB),0,0,0,,Bah-ha?
+Dialogue: 0,0:11:44.59,0:11:47.50,flashback,ASTA (FB),0,0,0,,Ama sanırım güçlendin ve buraya kadar geldin!
+Dialogue: 0,0:11:47.83,0:11:49.81,flashback,ASTA (FB),0,0,0,,Elimizden gelenin en iyisini yapalım!
+Dialogue: 0,0:11:58.97,0:12:00.76,italics,MIMOSA (INT),0,0,0,,Yeteri kadar büyüm yok!
+Dialogue: 0,0:12:00.76,0:12:03.11,italics,MIMOSA (INT),0,0,0,,İyileştirme olması gerektiği gibi gitmiyor!
+Dialogue: 0,0:12:05.03,0:12:06.47,italics,MIMOSA (INT),0,0,0,,Hayır...
+Dialogue: 0,0:12:06.47,0:12:10.29,italics,MIMOSA (INT),0,0,0,,Büyü tamamlanamadı... \NAma iyileşmeye yakın bile değil.
+Dialogue: 0,0:12:11.95,0:12:14.94,main,ASTA,0,0,0,,Teşekkürler... Mimosa...
+Dialogue: 0,0:12:15.29,0:12:16.77,main,MIMOSA,0,0,0,,Asta!
+Dialogue: 0,0:12:16.77,0:12:20.34,main,MIMOSA,0,0,0,,Savaşacak durumda değilsin!
+Dialogue: 0,0:12:23.32,0:12:26.60,main,ASTA,0,0,0,,Bekle... Sadece birazcık...
+Dialogue: 0,0:12:29.45,0:12:31.69,italics,MIMOSA (INT),0,0,0,,Oh... Ben...
+Dialogue: 0,0:12:34.57,0:12:37.44,italics,MIMOSA (INT),0,0,0,,Onu artık ikna edemem.
+Dialogue: 0,0:12:38.31,0:12:41.36,italics,MIMOSA (INT),0,0,0,,Asta'yı yöneten şey...
+Dialogue: 0,0:12:41.73,0:12:42.91,main,MIMOSA,0,0,0,,Lütfen...
+Dialogue: 0,0:12:43.60,0:12:45.97,main,MIMOSA,0,0,0,,Lütfen ölme...
+Dialogue: 0,0:12:46.87,0:12:50.37,main,SEKKE,0,0,0,,Bekle, bekle, bekle, bekle. \NZerre mantıklı değil bu!
+Dialogue: 0,0:12:50.73,0:12:53.33,main,SEKKE,0,0,0,,Sen hala kötü durumdasın!
+Dialogue: 0,0:12:53.33,0:12:55.79,main,SEKKE,0,0,0,,Bu halde ne yapabilirsin ki?!
+Dialogue: 0,0:12:56.45,0:12:59.13,main,SEKKE,0,0,0,,O kaptanlar bile yenemedi!
+Dialogue: 0,0:12:59.59,0:13:02.38,main,SEKKE,0,0,0,,Sen ne yapabileceksin?!
+Dialogue: 0,0:13:02.73,0:13:06.13,main,SEKKE,0,0,0,,Sen sadece büyüsüz... bir köylüsün...
+Dialogue: 0,0:13:06.98,0:13:08.80,main,SEKKE,0,0,0,,Sen sadece...
+Dialogue: 0,0:13:09.65,0:13:12.39,italics,SEKKE (INT),0,0,0,,Sen sadece...
+Dialogue: 0,0:13:14.81,0:13:15.93,italics,SEKKE (INT),0,0,0,,Sıçayım.
+Dialogue: 0,0:13:16.31,0:13:18.56,italics,SEKKE (INT),0,0,0,,Kahretsin, kahretsin, kahretsin!
+Dialogue: 0,0:13:23.54,0:13:24.19,italics,SEKKE (INT),0,0,0,,Neden...
+Dialogue: 0,0:13:25.97,0:13:27.20,italics,SEKKE (INT),0,0,0,,Bunca zamanım varken...
+Dialogue: 0,0:13:40.17,0:13:43.12,italics,SEKKE (INT),0,0,0,,Neden daha da güçlendim?!
+Dialogue: 0,0:13:44.97,0:13:46.99,italics,SEKKE (INT),0,0,0,,Senin gibi!
+Dialogue: 0,0:13:51.56,0:13:52.65,main,ASTA,0,0,0,,Yuno...
+Dialogue: 0,0:13:53.77,0:13:55.73,main,ASTA,0,0,0,,Orada olacağım...
+Dialogue: 0,0:13:59.37,0:14:03.07,main,NACHT,0,0,0,,Savaşamayanlar bölgeyi terk etmeli.
+Dialogue: 0,0:14:05.50,0:14:08.33,main,NACHT,0,0,0,,Sen savaşacak güçde değilsin artık.
+Dialogue: 0,0:14:09.85,0:14:12.33,main,ASTA,0,0,0,,Hâlâ... yapabilirim...
+Dialogue: 0,0:14:13.24,0:14:16.63,italics,NACHT (INT),0,0,0,,Ama.. Asta'nın Anti-Büyüsündan başka,
+Dialogue: 0,0:14:16.63,0:14:19.07,italics,NACHT (INT),0,0,0,,Lucifero'yu yenecek bir şeyimiz yok.
+Dialogue: 0,0:14:22.38,0:14:25.46,main,NACHT,0,0,0,,Tek başına olmaz. Beraber saldıracağız.
+Dialogue: 0,0:14:25.46,0:14:26.41,main,ASTA,0,0,0,,Evet efendim!
+Dialogue: 0,0:15:04.44,0:15:07.26,italics,YUNO (INT),0,0,0,,Hiç bir saldırımız işe yaramıyor...
+Dialogue: 0,0:15:07.50,0:15:10.68,italics,MEREOLEONA (INT),0,0,0,,Ve bir saldırı yersek ölümcül olacak...
+Dialogue: 0,0:15:11.09,0:15:12.18,italics,MEREOLEONA (INT),0,0,0,,Ama...
+Dialogue: 0,0:15:17.77,0:15:19.21,italics,YUNO/MEREOLEONA (INT),0,0,0,,Savaşabiliriz!
+Dialogue: 0,0:15:20.67,0:15:25.06,italics,LUCIFERO (INT),0,0,0,,Neden bu böceklerle savaşmak zorundayım?
+Dialogue: 0,0:15:25.77,0:15:28.28,italics,LUCIFERO (INT),0,0,0,,O şerefsizi hızlıca öldürmem lazım!\N
+Dialogue: 0,0:15:28.66,0:15:31.02,main,LUCIFERO,0,0,0,,Adrammelech!
+Dialogue: 0,0:15:31.02,0:15:33.87,main,LUCIFERO,0,0,0,,Bu ikisi sende!
+Dialogue: 0,0:15:34.60,0:15:36.36,main,ADRAMMELECH,0,0,0,,Yok, pas geçiyorum.
+Dialogue: 0,0:15:37.14,0:15:38.62,main,LUCIFERO,0,0,0,,Seni küçük...
+Dialogue: 0,0:15:38.88,0:15:43.04,main,ADRAMMELECH,0,0,0,,Senin savaşmanı\N izlemek daha zevkli Lucifero.
+Dialogue: 0,0:15:44.74,0:15:47.67,main,MEREOLEONA,0,0,0,,Çok popüler değilsin değil mi?
+Dialogue: 0,0:15:50.21,0:15:53.47,italics,MEREOLEONA (INT),0,0,0,,Vücudum şeklini koruyamayacak...
+Dialogue: 0,0:15:53.72,0:15:57.74,main,ADRAMMELECH,0,0,0,,Ah... Tam da eğlenceli yerine geliyorduk...
+Dialogue: 0,0:15:57.74,0:16:00.48,main,ADRAMMELECH,0,0,0,,Belki de manasını bitirmiştir.
+Dialogue: 0,0:16:00.96,0:16:02.99,main,ADRAMMELECH,0,0,0,,İnsan limitleri sanırım.
+Dialogue: 0,0:16:04.03,0:16:04.96,main,LUCIFERO,0,0,0,,Öl.
+Dialogue: 0,0:16:24.13,0:16:25.42,italics,LUCIFERO (INT),0,0,0,,O ucube...
+Dialogue: 0,0:16:25.89,0:16:26.80,italics,LUCIFERO,0,0,0,,Gitmiş mi?
+Dialogue: 0,0:16:28.19,0:16:29.36,italics,NACHT (INT),0,0,0,,Şeytan Birleşmesi...
+Dialogue: 0,0:16:31.21,0:16:33.56,italics,NACHT (INT),0,0,0,,Mod: Canis x Equus!
+Dialogue: 0,0:16:43.80,0:16:46.86,italics,NACHT (INT),0,0,0,,Hayatım karşılığında onu durduracağım!
+Dialogue: 0,0:16:56.17,0:16:57.37,main,LUCIFERO,0,0,0,,Anlamsız.
+Dialogue: 0,0:17:00.92,0:17:04.37,main,LUCIFERO,0,0,0,,İşte buradasın... Seni pislik ucube.
+Dialogue: 0,0:17:12.12,0:17:15.06,main,ASTA,0,0,0,,Baş Kaptan... Natch!
+Dialogue: 0,0:17:24.50,0:17:27.05,italics,NACHT (INT),0,0,0,,Demek ki sınırım bu...
+Dialogue: 0,0:17:28.46,0:17:32.09,italics,NACHT (INT),0,0,0,,Seni görmeye geliyorum... Özür dilemeye...
+Dialogue: 0,0:17:33.69,0:17:35.03,italics,NACHT (INT),0,0,0,,Morgen...
+Dialogue: 0,0:17:46.73,0:17:49.25,main,YAMI,0,0,0,,Sonunda yine buluştuk ama cidden mi?
+Dialogue: 0,0:17:51.22,0:17:55.08,main,YAMI,0,0,0,,Benim yanımda öleyim deme, Baş Kaptan!
+Dialogue: 0,0:18:04.18,0:18:06.57,flashback italics,VANESSA (FB),0,0,0,,Bu raddede, Kaptan Yami...
+Dialogue: 0,0:18:07.93,0:18:08.88,flashback,VANESSA (FB),0,0,0,,Rouge?!
+Dialogue: 0,0:18:15.89,0:18:17.36,flashback,GREY (FB),0,0,0,,Onu iyileştireceğim!
+Dialogue: 0,0:18:19.29,0:18:20.29,flashback,VANESSA (FB),0,0,0,,Grey!
+Dialogue: 0,0:18:24.91,0:18:26.12,flashback italics,GREY (INT) (FB),0,0,0,,Bu...
+Dialogue: 0,0:18:26.56,0:18:28.83,flashback italics,GREY (FB),0,0,0,,Vücudunun yapısı değişti?
+Dialogue: 0,0:18:29.14,0:18:32.86,flashback italics,GREY (FB),0,0,0,,Sanki Asta'yı ele geçiren iblis gibi.
+Dialogue: 0,0:18:33.63,0:18:37.63,flashback italics,GREY (FB),0,0,0,,Fiziksel olarak bitik \Ndurumda, ama büyü ile dolu!
+Dialogue: 0,0:18:39.80,0:18:42.34,flashback,YAMI (FB),0,0,0,,Dark Magic: Black Moon.
+Dialogue: 0,0:18:47.93,0:18:51.13,flashback,YAMI (FB),0,0,0,,Beni kurtardınız, Grey ve Vanessa.
+Dialogue: 0,0:18:51.13,0:18:52.48,flashback,GREY/VANESSA (FB),0,0,0,,Kaptan!
+Dialogue: 0,0:18:57.15,0:18:58.49,flashback,YAMI (FB),0,0,0,,Sizler.
+Dialogue: 0,0:19:00.17,0:19:01.97,flashback,PATRY (FB),0,0,0,,Size olan borcumu ödemek isterim
+Dialogue: 0,0:19:01.97,0:19:07.16,flashback,PATRY (FB),0,0,0,,ama maalesef, büyü kitabım olmadan savaşda kullanışsızım.
+Dialogue: 0,0:19:07.59,0:19:13.13,flashback,VANGEANCE (FB),0,0,0,,Yami... Büyünle hala\N dövüşebilirsin diye düşünmüştük.
+Dialogue: 0,0:19:13.74,0:19:14.49,flashback,VANGEANCE (FB),0,0,0,,Al bunu.
+Dialogue: 0,0:19:16.10,0:19:20.05,flashback,VANGEANCE (FB),0,0,0,,World Tree Creation Magic: \NMistilteinn Blade.
+Dialogue: 0,0:19:21.04,0:19:23.45,flashback,VANGEANCE (FB),0,0,0,,Tüm büyümü aktardım.
+Dialogue: 0,0:19:23.77,0:19:26.76,flashback,VANGEANCE (FB),0,0,0,,Sana vermeme izin ver.
+Dialogue: 0,0:19:28.56,0:19:33.77,flashback,YAMI (FB),0,0,0,,Dürüst olmak gerekise, elflerle yaşadığın o şeyi hâlâ aşamadım...
+Dialogue: 0,0:19:38.12,0:19:40.54,flashback,YAMI (FB),0,0,0,,Ama ikimizde bu iki ucubeye yakalandık.
+Dialogue: 0,0:19:40.54,0:19:42.64,flashback,YAMI (FB),0,0,0,,Bununla hesabı kapattım.
+Dialogue: 0,0:19:43.05,0:19:46.77,flashback,YAMI (FB),0,0,0,,Eve canlı varırsak, içmeye gidelim.
+Dialogue: 0,0:19:47.45,0:19:50.78,main,LUCIFERO,0,0,0,,Sen... Karanlık Büyü kullanıcısı.
+Dialogue: 0,0:19:51.72,0:19:54.41,main,LUCIFERO,0,0,0,,Senin icabına sonra bakacağım.
+Dialogue: 0,0:20:07.38,0:20:09.89,italics,ZORA (INT),0,0,0,,Secret Counter Trap Magic x...
+Dialogue: 0,0:20:10.32,0:20:12.59,italics,SECRÉ (INT),0,0,0,,Mana Metodu: Mühür Büyüsü!
+Dialogue: 0,0:20:14.40,0:20:18.65,main,ZORA,0,0,0,,Üst sınıf biri olarak sana hünerlerimi sergilememe izin ver, Şeytan Kral!
+Dialogue: 0,0:20:18.94,0:20:20.57,main,SECRÉ,0,0,0,,Yeni eleman da!
+Dialogue: 0,0:20:21.99,0:20:23.95,main,YAMI,0,0,0,,İyidi, Sinirli Gözler Takımı!
+Dialogue: 0,0:20:24.29,0:20:26.12,main,NACHT,0,0,0,,Geride durmalısın.
+Dialogue: 0,0:20:26.12,0:20:30.58,main,YAMI,0,0,0,,Ne? Az önce götünü ben\N kurtardım, ne boş yapıyomusun?
+Dialogue: 0,0:20:31.04,0:20:34.58,main,NACHT,0,0,0,,Ben... Ölürsem de umrumda değil!
+Dialogue: 0,0:20:35.47,0:20:36.37,italics,NACHT (INT),0,0,0,,Yami...
+Dialogue: 0,0:20:36.87,0:20:40.81,italics,NACHT (INT),0,0,0,,Sana baktığımda, eski kendimi hatırlıyorum.
+Dialogue: 0,0:20:41.14,0:20:43.09,italics,NACHT (INT),0,0,0,,Nefret ettiğim kendim!
+Dialogue: 0,0:20:43.60,0:20:45.42,main,NACHT,0,0,0,,Yani beni kurtarma!
+Dialogue: 0,0:20:45.87,0:20:48.43,italics,NACHT (INT),0,0,0,,Lütfen, benden uzak dur...
+Dialogue: 0,0:20:49.22,0:20:52.41,italics,NACHT (INT),0,0,0,,Morgeni de senden aldım.
+Dialogue: 0,0:20:53.74,0:20:57.94,italics,NACHT (INT),0,0,0,,Benim gibi birini kurtarırken\N ölmeni istemiyorum!
+Dialogue: 0,0:21:00.62,0:21:01.71,italics,NACHT (INT),0,0,0,,Çünkü sen...
+Dialogue: 0,0:21:03.90,0:21:04.96,italics,NACHT (INT),0,0,0,,Benim değerli arkadaşımsın!
+Dialogue: 0,0:21:06.99,0:21:08.49,main,YAMI,0,0,0,,Sen salak mısın?
+Dialogue: 0,0:21:10.24,0:21:15.94,main,YAMI,0,0,0,,Yaşayacak ve Morgen \Ngibilere yardım edeceksin.
+Dialogue: 0,0:21:16.74,0:21:17.80,main,YAMI,0,0,0,,Ayrıca...
+Dialogue: 0,0:21:18.63,0:21:22.27,main,YAMI,0,0,0,,Arkadaşların birbirini kurtarması için bir kurala ihtiyacı var diye bir kaide yok.
+Dialogue: 0,0:21:24.24,0:21:25.21,main,YAMI,0,0,0,,Nacht!
+Dialogue: 0,0:21:27.96,0:21:31.45,flashback,MORGEN (FB),0,0,0,,Yami, sen ve kardeşin büyünüz hariç çok ortak yöne sahipsiniz.
+Dialogue: 0,0:21:32.18,0:21:34.93,flashback,MORGEN (FB),0,0,0,,Ben onun ikiziyim, ama sen onunla benden daha iyi anlaşıyorsun.
+Dialogue: 0,0:21:34.93,0:21:37.60,flashback,YAMI/NACHT (FB),0,0,0,,Sus ya. Çok ürkütücü.
+Dialogue: 0,0:21:38.32,0:21:44.61,flashback,MORGEN (FB),0,0,0,,İtiraf etmeyi sevmiyorum, ama ona benden daha iyi bir partner olacağını düşünüyorum.
+Dialogue: 0,0:21:47.55,0:21:48.33,main,NACHT,0,0,0,,Tch.
+Dialogue: 0,0:21:50.13,0:21:54.25,main,NACHT,0,0,0,,Çocuk gibi konuşmak \Niçin fazla büyüksün, Yami!
+Dialogue: 0,0:21:54.83,0:21:59.22,main,YAMI,0,0,0,,Erkekler içinde hep çocuk kalır, seni aptal.
+Dialogue: 0,0:21:59.22,0:22:03.51,main,NACHT,0,0,0,,Kes sesini. Adam gibi davran artık, mal.
+Dialogue: 0,0:22:04.68,0:22:07.38,main,YAMI,0,0,0,,Daha önemlisi, o şeye ne yapacağız?
+Dialogue: 0,0:22:07.38,0:22:10.09,main,NACHT,0,0,0,,Görünüşe göre, o şeytanlar kralı.
+Dialogue: 0,0:22:13.26,0:22:14.58,main,YAMI/NACHT,0,0,0,,Hadi...
+Dialogue: 0,0:22:15.37,0:22:17.40,main,YAMI/NACHT,0,0,0,,Gidip onunla biraz eğlenelim!
+Dialogue: 0,0:22:17.40,0:22:20.40,main,,0,0,0,,
